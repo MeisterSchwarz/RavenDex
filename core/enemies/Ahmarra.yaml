@@ -493,6 +493,6 @@ AH_Whiplash_Base_A_01:
 AH_Worm_DeepSea_A_01:
   schools: [death]
   locations:
-    - Ahmarra\Interiors\AH_Z03I01_ShellionHold
+    - Ahmarra/Interiors/AH_Z03I01_ShellionHold
 
   
