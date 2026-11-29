@@ -2,16 +2,58 @@ AZ-Caiman-Guard-A:
   schools: [life]
   locations:
     - Azteca/Interiors/AZ_Z06_Cave02
+AZ-Caiman-Guard-B:
+  schools: [death]
+  locations:
+    - Azteca/Interiors/AZ_Z07_CipactliCave
+AZ-Crab-Warrior-A:
+  schools: [fire]
+  locations:
+    - Azteca/AZ_Z08_PitchBlackLake
+AZ-Crab-Warrior-B:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z08_CaveOfTzapotec
+AZ-Dino-Undead-A:
+  schools: [ice]
+  locations:
+    - Azteca/AZ_Z12_Xibalba
+AZ-Dino-Undead-D:
+  schools: [storm]
+  locations:
+    - Azteca/AZ_Z12_Xibalba
+AZ-Eel-Tempest-A:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z06_WhirlpoolCave
+    - Azteca/Interiors/AZ_Z08_UnderwaterCat
+AZ-Elemental-Spirit-C:
+  schools: [storm]
+  locations:
+    - Azteca/AZ_Z10_FloatingMountains
 AZ-Elemental-Spirit-D:
   schools: [storm]
   locations:
     - Azteca/AZ_Z06_CloudburstIsland
     - Azteca/Interiors/AZ_Z06_Cave02
+    - Azteca/Interiors/AZ_Z08_CaveOfTzapotec
 AZ-Goliath-Crusher-C: 
   affinities:
     storm: 40
     death: 40
     myth: -40
+AZ-Human-LichMalistaire-A:
+  schools: [death]
+  locations:
+    - Azteca/AZ_Z12_Xibalba
+AZ-Jaguar-Shaman-A:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z10_Cave01
+AZ-Jaguar-Shaman-C:
+  schools: [life]
+  locations:
+    - Azteca/Interiors/AZ_Z08_UnderwaterCat
 AZ-Jaguar-Shaman-D:
   affinities:
     fire: -40
@@ -21,6 +63,14 @@ AZ-Parasaur-drkPriestF-C:
   schools: [balance]
   locations:
     - Azteca/Interiors/AZ_Z06_Cave01
+AZ-Parasaur-PriestF-D:
+  schools: [myth]
+  locations:
+    - Azteca/AZ_Z07_TierraDeBrea
+AZ-Parasaur-Undead-SkurkisMinion:
+  schools: [storm]
+  locations:
+    - Azteca/AZ_Z12_Xibalba
 AZ-Parrot-HunterF-B:
   schools: [fire]
   locations:
@@ -37,16 +87,67 @@ AZ-Parrot-Hunter-K:
   schools: [balance]
   locations:
     - Azteca/Interiors/AZ_Z06_Clearing01
+AZ-Piranha-Hunter-A:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z08_MakKnifeCave
+  affinities:
+    fire: 35
+    myth: 35
+    ice: -80
+AZ-Piranha-Hunter-B:
+  schools: [death]
+  locations:
+    - Azteca/AZ_Z08_PitchBlackLake
+    - Azteca/Interiors/AZ_Z08_MakKnifeCave
+  affinities:
+    life: 40
+    ice: 40
+    death: -40
 AZ-Pteranodon-Knight-A-PageEvent:
   affinities:
     fire: -40
     ice: 40
     storm: 40
+AZ-Pteranodon-Knight-D:
+  schools: [fire]
+  locations:
+    - Azteca/AZ_Z12_Xibalba
+AZ-Raptor-Warrior-F:
+  schools: [myth]
+  locations:
+    - Azteca/Interiors/AZ_Z09_XolotlTower01
+    - Azteca/AZ_Z12_Xibalba
+AZ-Seamonster-Ancient-B:
+  schools: [storm]
+  locations:
+    - Azteca/Interiors/AZ_Z10_Well
+AZ-Seamonster-Ancient-C:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z06_WhirlpoolCave
+AZ-Seamonster-Ancient-D:
+  schools: [ice]
+  locations:
+    - Azteca/AZ_Z08_PitchBlackLake
+    - Azteca/Interiors/AZ_Z10_Well
+AZ-Shdweave-Lord-A:
+  schools: [storm]
+  locations:
+    - Azteca/Interiors/AZ_Z09_Calmecac_Room01
+AZ-Shdweave-Warrior-A:
+  schools: [storm]
+  locations:
+    - Azteca/AZ_Z09_AltoAlto
+    - Azteca/AZ_Z12_Xibalba
 AZ-Shdweave-Warrior-C:
   schools: [balance]
   locations:
+    - Azteca/Interiors/AZ_Z04_CaveByRiver
     - Azteca/AZ_Z05_ZultunDock
     - Azteca/Interiors/AZ_Z05_CharredTower
+    - Azteca/Interiors/AZ_Z10_TurqoiseCave
+    - Azteca/AZ_Z12_Xibalba
 AZ-Shdweave-Warrior-D:
   schools: [life]
   locations:
@@ -55,10 +156,59 @@ AZ-Shdweave-Warrior-E:
   schools: [balance]
   locations:
     - Azteca/Interiors/AZ_Z05_CharredTower
+AZ-Shdweave-Warrior-F:
+  schools: [balance]
+  locations:
+    - Azteca/AZ_Z06_CloudburstIsland
+    - Azteca/Interiors/AZ_Z06_HouseOfFlowers
+    - Azteca/Interiors/AZ_Z09_XolotlTower01
+AZ-Shdweave-Warrior-G:
+  schools: [death]
+  locations:
+    - Azteca/Interiors/AZ_Z10_TurqoiseCave
+AZ-Shdweave-Warrior-H:
+  schools: [life]
+  locations:
+    - Azteca/Interiors/AZ_Z04_CaveByRiver
 AZ-Toucan-Warrior-A:
   schools: [fire]
   locations:
     - Azteca/AZ_Z09_AltoAlto
+    - Azteca/Interiors/AZ_Z10_FireCave
+AZ-Toucan-Warrior-B:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z10_FireCave
+AZ-Treant-Flower-B:
+  schools: [myth]
+  locations:
+    - Azteca/Interiors/AZ_Z06_HouseOfFlowers
+AZ-Tritops-Mummy-A:
+  schools: [death]
+  locations:
+    - Azteca/Interiors/AZ_Z08_Cave01
+AZ-Tritops-SpkWarrior-A:
+  schools: [myth]
+  locations:
+    - Azteca/AZ_Z07_TierraDeBrea
+AZ-Tritops-SpkWarrior-B:
+  schools: [life]
+  locations:
+    - Azteca/AZ_Z07_TierraDeBrea
+AZ-Tritops-Undead-A:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z08_Cave01
+AZ-Quetzal-Messenger-C:
+  schools: [life]
+  locations:
+    - Azteca/AZ_Z07_TierraDeBrea
+    - Azteca/Interiors/AZ_Z07_MotherQuetzalCave
+    - Azteca/Interiors/AZ_Z10_Cave01
+AZ-Quetzal-Messenger-E:
+  schools: [life]
+  locations:
+    - Azteca/Interiors/AZ_Z07_MotherQuetzalCave
 Student-Fire-PageEvent:
   affinities: 
     ice: -11

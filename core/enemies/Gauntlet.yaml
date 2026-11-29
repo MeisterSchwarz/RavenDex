@@ -1,0 +1,39 @@
+ME-GTAV01-BadgerKnight-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [ice]
+ME-GTAV01-BadgerKnight_Minion-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [ice]
+ME-GTAV01-CrabKnight-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [death]
+ME-GTAV01-DeerKnight-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [storm]
+ME-GTAV01-DeerKnight_Minion-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [storm]
+ME-GTAV01-DogKnight-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [balance]
+ME-GTAV01-DogKnight_Minion-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+ME-GTAV01-FoxKnight-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [myth]
+ME-GTAV01-FoxKnight_Minion-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [myth]
+ME-GTAV01-WyrmBoss-150:
+  locations:
+    - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [life]

@@ -1,0 +1,36 @@
+AZ-Crab-Warrior-A:
+  treasurecards:
+    - item: ra
+      total: 1
+      rolls: 6
+  reagents:
+    - item: bronze_gear
+      total: 1
+      rolls: 6
+AZ-Elemental-Spirit-D:
+  reagents:
+    - item: black_lotus
+      total: 3
+      rolls: 12
+    - item: bone
+      total: 1
+      rolls: 6
+AZ-Piranha-Hunter-B:
+  reagents:
+    - item: fire_blossom
+      total: 3
+      rolls: 18
+    - item: black_lotus
+      total: 2
+      rolls: 6
+AZ-Shdweave-Warrior-F:
+  reagents:
+    - item: bone
+      total: 1
+      rolls: 6
+    - item: bronze
+      total: 1
+      rolls: 6
+    - item: silver
+      total: 1
+      rolls: 6

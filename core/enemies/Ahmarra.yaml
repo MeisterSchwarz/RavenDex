@@ -24,7 +24,7 @@ AH_BirdMonster_Base_A_01:
   affinities:
     death: 15
     any: -15
-    lfie: -30
+    life: -30
 AH_BirdMonster_Base_A_03:
   schools: [myth]
   locations:
@@ -33,6 +33,11 @@ AH_BirdMonster_Base_A_03:
     storm: 20
     any: -22
     myth: -42
+AH_BirdMonster_Base_A_04:
+  ref: AH_BirdMonster_Base_A_03
+  locations:
+    - Ahmarra/Interiors/AH_Z03I04_StormManipulator
+    - Ahmarra/Interiors/AH_Z03I05_SkyDock
 AH_BirdMonster_Base_C_01:
   schools: [balance]
   locations:
@@ -161,6 +166,15 @@ AH_Khrulhu_PriestF_A_01:
     storm: 30
     any: -36
     myth: -66
+AH_Khrulhu_Rage_A_01:
+  schools: [fire]
+  locations:
+    - Ahmarra/AH_Z03_IslandOfTheStorm_B
+    - Ahmarra/Interiors/AH_Z03I04_StormManipulator
+AH_Khrulhu_Rage_A_02:
+  schools: [life]
+  locations:
+    - Ahmarra/Interiors/AH_Z03I03_RunicRepository
 AH_Khrulhu_Scientist_A_01:
   locations:
     - Ahmarra/Interiors/AH_Z02I07_FinalTear
@@ -450,6 +464,7 @@ AH_WhaleBird_Base_A_03:
   schools: [death]
   locations:
     - Ahmarra/Interiors/AH_Z00I03_DangerousWhirlpool
+    - Ahmarra/Interiors/AH_Z03I05_SkyDock
   affinities:
     life: 15
     death: -33
@@ -475,5 +490,9 @@ AH_Whiplash_Base_A_01:
   locations:
     - Ahmarra/AH_Z10_DarkWaterTrench
     - Ahmarra/Interiors/AH_Z10I04_RuinedMegalith
+AH_Worm_DeepSea_A_01:
+  schools: [death]
+  locations:
+    - Ahmarra\Interiors\AH_Z03I01_ShellionHold
 
   

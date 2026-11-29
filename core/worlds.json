@@ -158,5 +158,10 @@
     "image": "wizardcity",
     "order": 102,
     "type": "system"
+  },
+  "Gauntlet": {
+    "image": "gauntlet",
+    "order": 103,
+    "type": "side"
   }
 }

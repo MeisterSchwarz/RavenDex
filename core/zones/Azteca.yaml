@@ -6,9 +6,11 @@ Azteca/AZ_Z04_SaltmeadowSwamp: {}
 Azteca/AZ_Z05_ZultunDock: {}
 Azteca/AZ_Z06_CloudburstIsland: {}
 Azteca/AZ_Z07_TierraDeBrea: {}
+Azteca/AZ_Z08_PitchBlackLake: {}
 Azteca/AZ_Z09_AltoAlto: {}
 Azteca/AZ_Z10_FloatingMountains: {}
 Azteca/AZ_Z11_TwinGiants: {}
+Azteca/AZ_Z12_Xibalba: {}
 Azteca/Interiors/AZ_Z00_HungryLizard: {}
 Azteca/Interiors/AZ_Z00_YacatesHouse: {}
 Azteca/Interiors/AZ_Z01_BlackSunPyramid_Room01: {}
@@ -27,6 +29,7 @@ Azteca/Interiors/AZ_Z02_Mine01_04: {}
 Azteca/Interiors/AZ_Z02_Mine03: {}
 Azteca/Interiors/AZ_Z02_Tomb01: {}
 Azteca/Interiors/AZ_Z02_WhiteFirePyramid: {}
+Azteca/Interiors/AZ_Z03_Clearing01: {}
 Azteca/Interiors/AZ_Z03_HallOfPlumage_Room01: {}
 Azteca/Interiors/AZ_Z03_HallOfPlumage_Room03: {}
 Azteca/Interiors/AZ_Z03_HallOfPlumage_Room04: {}
@@ -35,6 +38,7 @@ Azteca/Interiors/AZ_Z03_Tomb02: {}
 Azteca/Interiors/AZ_Z03_Tomb03: {}
 Azteca/Interiors/AZ_Z03_Tomb04: {}
 Azteca/Interiors/AZ_Z03_Tomb05: {}
+Azteca/Interiors/AZ_Z04_CaveByRiver: {}
 Azteca/Interiors/AZ_Z04_Clearing01: {}
 Azteca/Interiors/AZ_Z04_DeadTreeCavern: {}
 Azteca/Interiors/AZ_Z04_MonquistanShipHold: {}
@@ -50,7 +54,29 @@ Azteca/Interiors/AZ_Z05_Tower02: {}
 Azteca/Interiors/AZ_Z06_Cave01: {}
 Azteca/Interiors/AZ_Z06_Cave02: {}
 Azteca/Interiors/AZ_Z06_Clearing01: {}
+Azteca/Interiors/AZ_Z06_HouseOfFlowers: {}
+Azteca/Interiors/AZ_Z06_WhirlpoolCave: {}
+Azteca/Interiors/AZ_Z07_Cave01: {}
+Azteca/Interiors/AZ_Z07_CipactliCave: {}
+Azteca/Interiors/AZ_Z07_MotherQuetzalCave: {}
+Azteca/Interiors/AZ_Z08_Cave01: {}
+Azteca/Interiors/AZ_Z08_CaveOfTzapotec: {}
+Azteca/Interiors/AZ_Z08_MakKnifeCave: {}
+Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room01: {}
+Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room02:
+  ref: Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room01
+Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room03:
+  ref: Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room01
+Azteca/Interiors/AZ_Z08_UnderwaterCat: {}
 Azteca/Interiors/AZ_Z09_Calmecac_Room01: {}
+Azteca/Interiors/AZ_Z09_FeatherPalace: {}
+Azteca/Interiors/AZ_Z09_XolotlTower01: {}
+Azteca/Interiors/AZ_Z09_XolotlTower02: {}
+Azteca/Interiors/AZ_Z10_Cave01: {}
+Azteca/Interiors/AZ_Z10_FireCave: {}
+Azteca/Interiors/AZ_Z10_SevenStabs: {}
+Azteca/Interiors/AZ_Z10_TurqoiseCave: {}
+Azteca/Interiors/AZ_Z10_Well: {}
 Azteca/Interiors/PageEvent/AZ_BossRoom: {}
 Azteca/Interiors/PageEvent/AZ_LandingZone: {}
 Azteca/Interiors/PageEvent/AZ_TrashMobs: {}

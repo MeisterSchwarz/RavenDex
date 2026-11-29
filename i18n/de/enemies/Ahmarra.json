@@ -4,6 +4,7 @@
     "Adv_AH_StormTitanAvatar_C_06": "Tri-Bunal-Richter",
     "AH_BirdMonster_Base_A_01": "Albatros",
     "AH_BirdMonster_Base_A_03": "Albatros",
+    "AH_BirdMonster_Base_A_04": "Albatros",
     "AH_BirdMonster_Base_C_01": "Rara Avis",
     "AH_Card_SpellCard_B_01": "Waffenkarte",
     "AH_Card_SpellCard_D_01": "Monsterkarte",
@@ -28,6 +29,8 @@
     "AH_Khrulhu_Monster_B_02": "Gnorrik-Schlurfer (H5320)",
     "AH_Khrulhu_Monster_B_03": "Künstlicher Schlurfer",
     "AH_Khrulhu_PriestF_A_01": "Lapona Kelekel",
+    "AH_Khrulhu_Rage_A_01": "Zornschrecker",
+    "AH_Khrulhu_Rage_A_02": "Passiv-Aggressiver Schrecker",
     "AH_Khrulhu_Scientist_A_01": "Soulik Olishipa",
     "AH_Khrulhu_Scientist_A_02": "Soulik Olishipa",
     "AH_Khrulhu_Scientist_A_03": "Balaur",
@@ -87,5 +90,6 @@
     "AH_WhaleBird_Base_A_03": "Walvogel",
     "AH_WhaleBird_Base_A_04": "Wohlgenährter Walvogel",
     "AH_WhaleBird_Base_B_01": "Mörderwalvogel",
-    "AH_Whiplash_Base_A_01": "Peitschenschlagkalmar"
+    "AH_Whiplash_Base_A_01": "Peitschenschlagkalmar",
+    "AH_Worm_DeepSea_A_01": "Sinekling"
 }

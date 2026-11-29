@@ -2,6 +2,7 @@ feint:
     school: death
 ice_trap:
     school: ice
+ra: {}
 spirit_trap:
     school: balance
 storm_trap:

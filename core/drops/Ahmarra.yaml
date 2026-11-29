@@ -3,6 +3,16 @@ AH_Jellyfish_Alien_A_01:
     - item: turquoise
       total: 1
       rolls: 2 
+AH_Khrulhu_Rage_A_01:
+  treasurecards:
+    - item: storm_trap
+      total: 1
+      rolls: 3
+AH_LandFish_Base_A_01:
+  reagents:
+    - item: copper
+      total: 1
+      rolls: 3
 AH_Octopus_Alien_A_01:
   reagents:
     - item: bone
