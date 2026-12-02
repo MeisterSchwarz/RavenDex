@@ -1,0 +1,16 @@
+PL_Monquistan_Soldier_A:
+  schools: [myth]
+  locations:
+    - Polaris/Interiors/PL_Z01_TorcidosOffice
+PL_Penguin_Officer_A:
+  schools: [storm]
+  locations:
+    - Polaris/PL_Z01_Harbor
+PL_Penguin_Officer_C:
+  schools: [storm]
+  locations:
+    - Polaris/Interiors/PL_Z00_FirstPrecinct
+PL_Penguin_Officer_D:
+  schools: [myth]
+  locations:
+    - Polaris/Interiors/PL_Z00_FirstPrecinct

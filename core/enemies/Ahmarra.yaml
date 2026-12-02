@@ -46,10 +46,18 @@ AH_Card_SpellCard_B_01:
   schools: [storm]
   locations:
     - Ahmarra/Interiors/AH_Z09I04_WeaponsStockpile
+AH_Card_SpellCard_C_01:
+  schools: [life]
+  locations:
+    - Ahmarra/Interiors/AH_Z09I03_DeadCells
 AH_Card_SpellCard_D_01:
   schools: [myth]
   locations:
     - Ahmarra/Interiors/AH_Z09I07_ShrineofUsuKieil
+AH_Cat_WarriorF_D_Exort_01:
+  schools: [myth, death]
+  locations:
+    - Ahmarra/Interiors/AH_Z08I02_Loveshack
 AH_Dwarf_Professor_A_01:
   schools: [fire]
   locations:
@@ -138,6 +146,8 @@ AH_Khrulhu_BugF_B_01:
   schools: [shadow]
   locations:
     - Ahmarra/Interiors/AH_Z04I10_BugIslandWhirlpool
+  affinities:
+    any: -46
 AH_Khrulhu_Instructor_A_02:
   schools: [death]
   locations:
@@ -158,6 +168,10 @@ AH_Khrulhu_Monster_B_03:
   schools: [balance]
   locations:
     - Ahmarra/Interiors/AH_Z08I03_BeastPen
+AH_Khrulhu_Monster_B_05:
+  schools: [balance]
+  locations:
+    - Ahmarra\Interiors\AH_Z07I04_InteractiveExhibit
 AH_Khrulhu_PriestF_A_01:
   schools: [myth, life]
   locations:
@@ -231,6 +245,22 @@ AH_Khrulhu_Stars_A_02:
     - Ahmarra/Interiors/AH_Z06I05_BombshellStockpile
 AH_Khrulhu_Stars_A_03:
   ref: AH_Khrulhu_Stars_A_02
+AH_Khrulhu_Stars_A_05:
+  schools: [death]
+  locations:
+    - Ahmarra/Interiors/AH_Z08I02_Loveshack
+AH_Khrulhu_Stars_A_06:
+  schools: [storm]
+  locations:
+    - Ahmarra/Interiors/AH_Z08I05_TritonStorehouse
+AH_Khrulhu_Stars_A_07:
+  ref: AH_Khrulhu_Stars_A_06
+AH_Khrulhu_Stars_A_09:
+  schools: [death]
+  locations:
+    - Ahmarra\Interiors\AH_Z07I06_FallenTear
+AH_Khrulhu_Stars_A_10:
+  ref: AH_Khrulhu_Stars_A_09
 AH_Khrulhu_Stars_A_14:
   schools: [storm]
   locations:
@@ -296,6 +326,10 @@ AH_Moose_Fighter_B_01:
   schools: [life]
   locations:
     - Ahmarra/Interiors/AH_Z09I07_ShrineofUsuKieil
+AH_Nimbari_Crewman_01:
+  schools: [storm]
+  locations:
+    - Ahmarra/Interiors/AH_Z08I02_Loveshack
 AH_Nimbari_HelenaF_01:
   schools: [storm]
   locations:
@@ -304,6 +338,10 @@ AH_Octopus_Alien_A_01:
   schools: [storm, myth]
   locations:
     - Ahmarra/AH_Z02_FloodedCity
+AH_Octopus_Alien_A_04:
+  schools: [fire]
+  locations:
+    - Ahmarra\Interiors\AH_Z07I04_InteractiveExhibit
 AH_Player_Adventure_A_01:
   schools: [fire]
   locations:
@@ -316,6 +354,12 @@ AH_Player_Never_A_01:
   schools: [myth]
   locations:
     - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
+AH_Shadow_Tank_A_01_Minion:
+  schools: [shadow, ice]
+  locations:
+    - Ahmarra/Interiors/AH_Z04I10_BugIslandWhirlpool
+  affinities:
+    any: -80
 AH_StormTitanAvatar_01:
   schools: [myth, storm]
   locations:
@@ -361,6 +405,10 @@ AH_Triwhal_Base_A_01:
   schools: [myth]
   locations:
     - Ahmarra/Interiors/AH_Z00I03_DangerousWhirlpool
+AH_Triwhal_Base_A_03:
+  schools: [ice]
+  locations:
+    - Ahmarra/Interiors/AH_Z07I04_InteractiveExhibit
 AH_Triwhal_Base_A_04:
   schools: [ice]
   locations:
@@ -411,6 +459,22 @@ AH_Turtle_Actor_QuestionF_A_02:
   ref: AH_Turtle_Actor_QuestionF_A_01
 AH_Turtle_Actor_QuestionF_A_03:
   ref: AH_Turtle_Actor_QuestionF_A_01
+AH_Turtle_FanaticCaptainF_A_01:
+  schools: [balance]
+  locations:
+    - Ahmarra/Interiors/AH_Z01I02_ShellionFleet
+AH_Turtle_FanaticF_A_01:
+  schools: [death]
+  locations:
+    - Ahmarra/Interiors/AH_Z06I01_RuinedOutpost
+AH_Turtle_FanaticF_A_01:
+  schools: [ice]
+  locations:
+    - Ahmarra/Interiors/AH_Z06I01_RuinedOutpost
+AH_Turtle_FanaticF_B_01:
+  schools: [storm, myth]
+AH_Turtle_FanaticF_C_04:
+  ref: AH_Turtle_Fanatic_A_01
 AH_Turtle_Fanatic_A_01:
   schools: [life]
   locations:
@@ -434,14 +498,6 @@ AH_Turtle_Fanatic_C_01:
     myth: 30
     any: -30
     storm: -60
-AH_Turtle_FanaticCaptainF_A_01:
-  schools: [balance]
-  locations:
-    - Ahmarra/Interiors/AH_Z01I02_ShellionFleet
-AH_Turtle_FanaticF_B_01:
-  schools: [storm, myth]
-AH_Turtle_FanaticF_C_04:
-  ref: AH_Turtle_Fanatic_A_01
 AH_Turtle_Trooper_A_01:
   schools: [life]
   locations:
@@ -477,6 +533,10 @@ AH_WhaleBird_Base_A_04:
     fire: 30
     any: -57
     ice: -87
+AH_WhaleBird_Base_A_06:
+  schools: [storm]
+  locations:
+    - Ahmarra/Interiors/AH_Z07I04_InteractiveExhibit
 AH_WhaleBird_Base_B_01:
   schools: [death, storm]
   locations: 

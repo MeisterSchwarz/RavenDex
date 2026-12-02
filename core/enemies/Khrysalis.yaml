@@ -1,2 +1,10 @@
+KR_Dog_Warlord_A_BossfightSP:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I03_Galleries
+KR_Lion_Warlord_A_BossfightSP:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I03_Galleries
 KM_Prawn_Cabalist_C_01: {}
 KM_Spider_Mage_A_01: {}

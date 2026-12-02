@@ -17,6 +17,9 @@ AZ-Crab-Warrior-B:
 AZ-Dino-Undead-A:
   schools: [ice]
   locations:
+    - Azteca/Interiors/AZ_Z11_Butterfly_Shrine
+    - Azteca/Interiors/AZ_Z11_Cave01
+    - Azteca/Interiors/AZ_Z11_Cave02
     - Azteca/AZ_Z12_Xibalba
 AZ-Dino-Undead-D:
   schools: [storm]
@@ -31,6 +34,7 @@ AZ-Elemental-Spirit-C:
   schools: [storm]
   locations:
     - Azteca/AZ_Z10_FloatingMountains
+    - Azteca/Interiors/AZ_Z11_Cave04
 AZ-Elemental-Spirit-D:
   schools: [storm]
   locations:
@@ -104,6 +108,10 @@ AZ-Piranha-Hunter-B:
     life: 40
     ice: 40
     death: -40
+AZ-Pteranodon-Knight-A:
+  schools: [myth]
+  locations:
+    - Azteca/AZ_Z11_TwinGiants
 AZ-Pteranodon-Knight-A-PageEvent:
   affinities:
     fire: -40
@@ -113,6 +121,10 @@ AZ-Pteranodon-Knight-D:
   schools: [fire]
   locations:
     - Azteca/AZ_Z12_Xibalba
+AZ-Pteranodon-Knight-E:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z11_Cave03
 AZ-Raptor-Warrior-F:
   schools: [myth]
   locations:
@@ -135,6 +147,10 @@ AZ-Shdweave-Lord-A:
   schools: [storm]
   locations:
     - Azteca/Interiors/AZ_Z09_Calmecac_Room01
+AZ-Shdweave-Lord-B:
+  schools: [death]
+  locations:
+    - Azteca/Interiors/AZ_Z11_Cave03
 AZ-Shdweave-Warrior-A:
   schools: [storm]
   locations:
@@ -199,6 +215,10 @@ AZ-Tritops-Undead-A:
   schools: [ice]
   locations:
     - Azteca/Interiors/AZ_Z08_Cave01
+AZ-Tritops-Warrior-K:
+  schools: [storm]
+  locations:
+    - Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room03
 AZ-Quetzal-Messenger-C:
   schools: [life]
   locations:

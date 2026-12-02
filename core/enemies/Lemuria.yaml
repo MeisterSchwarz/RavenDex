@@ -1,0 +1,25 @@
+LM_Chicken_Hero_A_02:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Crane_Hero_A_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Deer_Hero_A_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Deer_HeroineF_A_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Dog_Hero_A_01:
+  schools: [storm]
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Duck_HeroineF_A_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Horse_Explorer_A_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+LM_Mander_Hero_B_01:
+  locations:
+    - Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner

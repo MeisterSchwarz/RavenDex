@@ -15,7 +15,7 @@ GH2-Giants-2-BOSS-R10:
   locations:
     - Grizzleheim/GH_HFjord/GH_Nastrond
 GH2-Giants-4-BOSS-R10:
-    schools: [death]
+  schools: [death]
   locations:
     - Grizzleheim/GH_HFjord/GH_Nastrond
 GH2-IceTroll-5-R10:

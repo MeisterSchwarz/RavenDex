@@ -77,6 +77,17 @@ Azteca/Interiors/AZ_Z10_FireCave: {}
 Azteca/Interiors/AZ_Z10_SevenStabs: {}
 Azteca/Interiors/AZ_Z10_TurqoiseCave: {}
 Azteca/Interiors/AZ_Z10_Well: {}
+Azteca/Interiors/AZ_Z11_Butterfly_Shrine: {}
+Azteca/Interiors/AZ_Z11_Cave01: {}
+Azteca/Interiors/AZ_Z11_Cave02: {}
+Azteca/Interiors/AZ_Z11_Cave03: {}
+Azteca/Interiors/AZ_Z11_Cave04: {}
+Azteca/Interiors/AZ_Z11_Cave05: {}
+Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room01: {}
+Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room02:
+  ref: AZ_Z11_PyramidFallingStar_Room01
+Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room03:
+  ref: AZ_Z11_PyramidFallingStar_Room01
 Azteca/Interiors/PageEvent/AZ_BossRoom: {}
 Azteca/Interiors/PageEvent/AZ_LandingZone: {}
 Azteca/Interiors/PageEvent/AZ_TrashMobs: {}

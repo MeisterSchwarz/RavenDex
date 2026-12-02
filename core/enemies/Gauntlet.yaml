@@ -25,6 +25,7 @@ ME-GTAV01-DogKnight-150:
 ME-GTAV01-DogKnight_Minion-150:
   locations:
     - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+  schools: [balance]
 ME-GTAV01-FoxKnight-150:
   locations:
     - MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01

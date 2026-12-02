@@ -1,0 +1,10 @@
+stallion_quartermane:
+  enemies:
+    - LM_Crane_Hero_A_01
+    - LM_Deer_Hero_A_01
+    - LM_Deer_HeroineF_A_01
+    - LM_Dog_Hero_A_01
+    - LM_Mander_Hero_B_01
+    - LM_Duck_HeroineF_A_01
+    - LM_Horse_Explorer_A_01
+    - LM_Chicken_Hero_A_02
