@@ -85,9 +85,9 @@ Azteca/Interiors/AZ_Z11_Cave04: {}
 Azteca/Interiors/AZ_Z11_Cave05: {}
 Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room01: {}
 Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room02:
-  ref: AZ_Z11_PyramidFallingStar_Room01
+  ref: Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room01
 Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room03:
-  ref: AZ_Z11_PyramidFallingStar_Room01
+  ref: Azteca/Interiors/AZ_Z11_PyramidFallingStar_Room01
 Azteca/Interiors/PageEvent/AZ_BossRoom: {}
 Azteca/Interiors/PageEvent/AZ_LandingZone: {}
 Azteca/Interiors/PageEvent/AZ_TrashMobs: {}
