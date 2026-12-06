@@ -1,8 +1,15 @@
 Khrysalis/Interiors/KM_ShrimpHideout_02: {}
 Khrysalis/Interiors/KR_Z00_I00_BenightedBurrow: {}
+Khrysalis/Interiors/KR_Z00_I01_WeepingTower_01: {}
+Khrysalis/Interiors/KR_Z00_I01_WeepingTower_02:
+  ref: Khrysalis/Interiors/KR_Z00_I01_WeepingTower_01
+Khrysalis/Interiors/KR_Z00_I03_Bastion_TowerofSilence: {}
 Khrysalis/Interiors/KR_Z00_I04_Bastion_BlindTower: {}
 Khrysalis/Interiors/KR_Z00_I05_Bastion_BrokenTower: {}
 Khrysalis/Interiors/KR_Z00_I07_Mausoleum: {}
+Khrysalis/Interiors/KR_Z00_I07_Mausoleum_Room01: {}
+Khrysalis/Interiors/KR_Z00_I07_Mausoleum_Room02:
+  ref: Khrysalis/Interiors/KR_Z00_I07_Mausoleum_Room01
 Khrysalis/Interiors/KR_Z00_I07_Mausoleum_Room03: {}
 Khrysalis/Interiors/KR_Z00_I08_ThroneRoom: {}
 Khrysalis/Interiors/KR_Z00_TwoFaced: {}
@@ -12,20 +19,46 @@ Khrysalis/Interiors/KR_Z01_LimeBright: {}
 Khrysalis/Interiors/KR_Z01_QuietOne: {}
 Khrysalis/Interiors/KR_Z01_WarRoom: {}
 Khrysalis/Interiors/KR_Z01_ZanzaQuarters: {}
+Khrysalis/Interiors/KR_Z02_ButternutTower: {}
+Khrysalis/Interiors/KR_Z02_CavedInCave: {}
+Khrysalis/Interiors/KR_Z02_DetentionBlock: {}
+Khrysalis/Interiors/KR_Z02_Grotto: {}
 Khrysalis/Interiors/KR_Z02_HiddenCave: {}
 Khrysalis/Interiors/KR_Z02_Honeymill: {}
+Khrysalis/Interiors/KR_Z02_I02_HornetTower: {}
+Khrysalis/Interiors/KR_Z02_I07_Treasure: {}
+Khrysalis/Interiors/KR_Z02_I08_QueenCine: {}
+Khrysalis/Interiors/KR_Z02_I09_ThroneRoom: {}
 Khrysalis/Interiors/KR_Z02_I10_WaterCave: {}
+Khrysalis/Interiors/KR_Z02_KhazriCave: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_02: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_03: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_A: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_B: {}
+Khrysalis/Interiors/KR_Z02_VespaCave: {}
 Khrysalis/Interiors/KR_Z03_Cave_01: {}
 Khrysalis/Interiors/KR_Z03_DeathsHead_Cave_Int: {}
+Khrysalis/Interiors/KR_Z03_Foothold: {}
+Khrysalis/Interiors/KR_Z03_GlassShop: {}
 Khrysalis/Interiors/KR_Z03_I05_UmbraTent: {}
 Khrysalis/Interiors/KR_Z03_UlleksTent: {}
+Khrysalis/Interiors/KR_Z03_WeaponTent_Int: {}
 Khrysalis/Interiors/KR_Z03_WorldRazer_Tent: {}
+Khrysalis/Interiors/KR_Z04_I02_DragonflyNest: {}
+Khrysalis/Interiors/KR_Z04_I03CanyonWatchTower_01: {}
+Khrysalis/Interiors/KR_Z04_I03CanyonWatchTower_02:
+  ref: Khrysalis/Interiors/KR_Z04_I03CanyonWatchTower_01
+Khrysalis/Interiors/KR_Z04_I03_CanyonWatchTower:
+  ref: Khrysalis/Interiors/KR_Z04_I03CanyonWatchTower_01
+Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_01: {}
+Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_02:
+  ref: Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_01
+Khrysalis/Interiors/KR_Z04_I07_AbyssalCave: {}
+Khrysalis/Interiors/KR_Z04_I08_WampyCave: {}
+Khrysalis/Interiors/KR_Z04_I09_ChiroCave: {}
 Khrysalis/Interiors/KR_Z04_I10_UgorCave: {}
+Khrysalis/Interiors/KR_Z04_Overlook: {}
 Khrysalis/Interiors/KR_Z05_I10_CentralKeep: {}
 Khrysalis/Interiors/KR_Z05_I11_Keep_03: {}
 Khrysalis/Interiors/KR_Z05_Keep_04: {}

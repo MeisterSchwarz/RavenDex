@@ -62,6 +62,14 @@ AH_Dwarf_Professor_A_01:
   schools: [fire]
   locations:
     - Ahmarra/Interiors/AH_Z06I05_BombshellStockpile
+AH_Fantasia_Base_A_02:
+  schools: [myth]
+  locations:
+    - Ahmarra/Interiors/AH_Z05I03_Nautilizer
+AH_Fantasia_Base_A_03:
+  ref: AH_Fantasia_Base_A_02
+AH_Fantasia_Base_A_05:
+  ref: AH_Fantasia_Base_A_02
 AH_FishBot_B_01:
   schools: [fire, death]
   locations:
@@ -171,7 +179,7 @@ AH_Khrulhu_Monster_B_03:
 AH_Khrulhu_Monster_B_05:
   schools: [balance]
   locations:
-    - Ahmarra\Interiors\AH_Z07I04_InteractiveExhibit
+    - Ahmarra/Interiors/AH_Z07I04_InteractiveExhibit
 AH_Khrulhu_PriestF_A_01:
   schools: [myth, life]
   locations:
@@ -258,7 +266,7 @@ AH_Khrulhu_Stars_A_07:
 AH_Khrulhu_Stars_A_09:
   schools: [death]
   locations:
-    - Ahmarra\Interiors\AH_Z07I06_FallenTear
+    - Ahmarra/Interiors/AH_Z07I06_FallenTear
 AH_Khrulhu_Stars_A_10:
   ref: AH_Khrulhu_Stars_A_09
 AH_Khrulhu_Stars_A_14:
@@ -341,13 +349,29 @@ AH_Octopus_Alien_A_01:
 AH_Octopus_Alien_A_04:
   schools: [fire]
   locations:
-    - Ahmarra\Interiors\AH_Z07I04_InteractiveExhibit
+    - Ahmarra/Interiors/AH_Z07I04_InteractiveExhibit
 AH_Player_Adventure_A_01:
   schools: [fire]
   locations:
     - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
 AH_Player_Africa_A_01:
   schools: [fire]
+  locations:
+    - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
+AH_Player_Already_A_01:
+  schools: [life]
+  locations:
+    - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
+  affinities:
+    death: 30
+    life: -69
+    any: -39
+AH_Player_America_A_01:
+  schools: [storm]
+  locations:
+    - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
+AH_Player_Boredom_A_01:
+  schools: [ice]
   locations:
     - Ahmarra/Interiors/AH_Z09I06_NightmareShrine
 AH_Player_Never_A_01:
@@ -550,6 +574,10 @@ AH_Whiplash_Base_A_01:
   locations:
     - Ahmarra/AH_Z10_DarkWaterTrench
     - Ahmarra/Interiors/AH_Z10I04_RuinedMegalith
+AH_Whiplash_Base_A_02:
+  schools: [balance]
+  locations:
+    - Ahmarra/Interiors/AH_Z10I02_UnderwaterCrevice
 AH_Worm_DeepSea_A_01:
   schools: [death]
   locations:

@@ -11,6 +11,9 @@
     "AH_Card_SpellCard_D_01": "Monsterkarte",
     "AH_Cat_WarriorF_D_Exort_01": "Geistersäbel",
     "AH_Dwarf_Professor_A_01": "Ignus' Schande",
+    "AH_Fantasia_Base_A_02": "Rosa Fantasien",
+    "AH_Fantasia_Base_A_03": "Rosa Fantasien",
+    "AH_Fantasia_Base_A_05": "Rosa Fantasien",
     "AH_FishBot_B_01": "Kapitän Nemo",
     "AH_Jackalope_Professor_01": "Jakis Neugier",
     "AH_Jellyfish_Alien_A_01": "Qualle",
@@ -70,6 +73,9 @@
     "AH_Octopus_Alien_A_04": "Tobender Schädelzahn",
     "AH_Player_Adventure_A_01": "Warum Du Gingst",
     "AH_Player_Africa_A_01": "Wo Du Herkommst",
+    "AH_Player_Already_A_01": "Wann Kommst Du Zurück",
+    "AH_Player_America_A_01": "Wo Du Herkommst",
+    "AH_Player_Boredom_A_01": "Warum Du Gingst",
     "AH_Player_Never_A_01": "Wann Kommst Du Zurück",
     "AH_Shadow_Tank_A_01_Minion": "Dunkelster Wächter",
     "AH_StormTitanAvatar_01": "Dagan Gnorr",
@@ -106,5 +112,6 @@
     "AH_WhaleBird_Base_A_06": "Elektrischer Walvogel",
     "AH_WhaleBird_Base_B_01": "Mörderwalvogel",
     "AH_Whiplash_Base_A_01": "Peitschenschlagkalmar",
+    "AH_Whiplash_Base_A_02": "Tiefenscheusal",
     "AH_Worm_DeepSea_A_01": "Sinekling"
 }

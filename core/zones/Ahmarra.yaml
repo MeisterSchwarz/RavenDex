@@ -58,6 +58,7 @@ Ahmarra/Interiors/AH_Z06I01_RuinedOutpost: {}
 Ahmarra/Interiors/AH_Z06I03_Backroom: {}
 Ahmarra/Interiors/AH_Z06I04_RuinedLibrary: {}
 Ahmarra/Interiors/AH_Z06I05_BombshellStockpile: {}
+Ahmarra/Interiors/AH_Z06I06_RuinedShack: {}
 Ahmarra/Interiors/AH_Z06I08_AkashicCityUsu: {}
 Ahmarra/Interiors/AH_Z07I01_GalleryofDiscoveries: {}
 Ahmarra/Interiors/AH_Z07I02_QuarantineRoom: {}
@@ -81,6 +82,7 @@ Ahmarra/Interiors/AH_Z09I05_ShrineofUsuKieil: {}
 Ahmarra/Interiors/AH_Z09I06_NightmareShrine: {}
 Ahmarra/Interiors/AH_Z09I07_ShrineofUsuKieil: {}
 Ahmarra/Interiors/AH_Z10I01_TrenchCrossing: {}
+Ahmarra/Interiors/AH_Z10I02_UnderwaterCrevice: {}
 Ahmarra/Interiors/AH_Z10I03_UnderwaterVortex: {}
 Ahmarra/Interiors/AH_Z10I04_RuinedMegalith: {}
 Ahmarra/Interiors/AH_Z10I05_SkallofWar: {}
@@ -89,3 +91,4 @@ Ahmarra/Interiors/AH_Z10I07_SkallofJudgement: {}
 Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard:
   variant_of: Ahmarra/Interiors/AH_Z10I07_SkallofJudgement
   mode: challenge
+Ahmarra/Interiors/AH_Z10I14_CloudedPassage: {}

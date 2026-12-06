@@ -1,3 +1,13 @@
+AH_Warrior_Valkyrie_A_01:
+  schools: [balance]
+  locations:
+    - Celestia/Interiors/CL_Z07_ChamberOfSapwe
+  affinities:
+    death: 30
+    life: 30
+    myth: 30
+    balance: -76
+    any: -46
 CL-ColossusEarth-R10:
   affinities:
     death: 25

@@ -123,6 +123,14 @@ Kraken-WCBoss-L03:
   affinities:
     storm: -50
     myth: 20
+KR_Dino_Undead_A:
+  schools: [death]
+  locations:
+    - WizardCity/KR_IsleOfArachnis
+KR_Treant_Wildfire_B:
+  schools: [fire]
+  locations:
+    - WizardCity/KR_IsleOfArachnis
 Scarecrow-WCBoss-L03:
   schools: [fire]
   locations:

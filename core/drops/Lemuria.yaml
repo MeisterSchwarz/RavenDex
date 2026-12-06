@@ -1,0 +1,26 @@
+stallion_quartermane:
+  reagents:
+    - item: titanium
+      total: 2
+      rolls: 4
+    - item: cobalt
+      total: 2
+      rolls: 4
+    - item: mithril
+      total: 4
+      rolls: 4
+    - item: sunstone
+      total: 2
+      rolls: 4
+    - item: synthonium
+      total: 1
+      rolls: 4
+    - item: aether
+      total: 3
+      rolls: 4
+    - item: steel
+      total: 1
+      rolls: 4
+    - item: fire_blossom
+      total: 2
+      rolls: 4

@@ -1,10 +1,91 @@
+KM_Prawn_Cabalist_C_01: {}
+KM_Spider_Mage_A_01: {}
+KR_Bee_Warrior_A:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z02_ButternutTower
+    - Khrysalis/KR_Z02_MoonCliffs
+KR_Bee_Warrior_E:
+  schools: [ice]
+  locations:
+    - Khrysalis/Interiors/KR_Z02_ButternutTower
+KR_Bee_Warrior_G:
+  schools: [balance]
+  locations:
+    - Khrysalis/KR_Z02_MoonCliffs
+    - Khrysalis/Interiors/KR_Z02_I08_QueenCine
+KR_Bee_Warrior_H:
+  schools: [ice]
+  locations:
+    - Khrysalis/KR_Z03_LastWood
 KR_Dog_Warlord_A_BossfightSP:
   schools: [death]
   locations:
     - Khrysalis/Interiors/KR_Z12_I03_Galleries
+KR_Elemental_Smoke_A:
+  schools: [fire]
+  locations:
+    - Khrysalis/Interiors/KR_Z02_Honeymill
+KR_Goliath_Behemoth_B:
+  schools: [ice]
+  locations:
+    - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_02
+KR_Goliath_Behemoth_E:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z02_I08_QueenCine
+KR_Lion_Warlord_A:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z04_I03_CanyonWatchTower
 KR_Lion_Warlord_A_BossfightSP:
   schools: [life]
   locations:
     - Khrysalis/Interiors/KR_Z12_I03_Galleries
-KM_Prawn_Cabalist_C_01: {}
-KM_Spider_Mage_A_01: {}
+KR_Mantis_HunterF_C:
+  schools: [ice]
+  locations:
+    - Khrysalis/Interiors/KR_Z01_DoomMask
+KR_Milipede_Warrior_A:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z03_DeathsHead_Cave_Int
+    - Khrysalis/KR_Z04_TyrianGorge
+    - Khrysalis/Interiors/KR_Z04_I02_DragonflyNest
+KR_Milipede_Warrior_B:
+  schools: [death]
+  locations:
+    - Khrysalis/KR_Z04_TyrianGorge
+    - Khrysalis/Interiors/KR_Z04_I02_DragonflyNest
+KR_Milipede_Warrior_C:
+  schools: [fire]
+  locations:
+    - Khrysalis/KR_Z03_LastWood
+KR_Shdweave_Lord_B:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z04_I02_DragonflyNest
+KR_Shdweave_Warrior_A:
+  schools: [fire]
+  locations:
+    - Khrysalis/KR_Z03_LastWood
+    - Khrysalis/Interiors/KR_Z03_I05_UmbraTent
+    - Khrysalis/Interiors/KR_Z03_WeaponTent_Int
+KR_Shdweave_Warrior_F:
+  schools: [balance]
+  locations:
+    - Khrysalis/Interiors/KR_Z01_LimeBright
+KR_Shdweave_Warrior_G:
+  schools: [life]
+  locations:
+    - Khrysalis/KR_Z04_TyrianGorge
+KR_Spider_Giant_A:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_01
+    - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_02
+    - Khrysalis/Interiors/KR_Z00_I03_Bastion_TowerofSilence
+KR_Treant_Tormented_B:
+  schools: [death]
+  locations:
+    - Khrysalis/KR_Z04_TyrianGorge

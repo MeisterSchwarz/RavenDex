@@ -59,6 +59,7 @@
     "Ahmarra/Interiors/AH_Z06I03_Backroom": ["Verbotene Stadt", "Hinterzimmer"],
     "Ahmarra/Interiors/AH_Z06I04_RuinedLibrary": ["Verbotene Stadt", "Zerfallene Bibliothek"],
     "Ahmarra/Interiors/AH_Z06I05_BombshellStockpile": ["Verbotene Stadt", "Bombenvorrat"],
+    "Ahmarra/Interiors/AH_Z06I06_RuinedShack": ["Verbotene Stadt", "Verfallene Hütte"],
     "Ahmarra/Interiors/AH_Z06I08_AkashicCityUsu": "Akasha-Stadt (Usu)",
     "Ahmarra/Interiors/AH_Z07I01_GalleryofDiscoveries": ["Akasha-Stadt (Blau)", "Galerie der Entdeckungen"],
     "Ahmarra/Interiors/AH_Z07I02_QuarantineRoom": ["Akasha-Stadt (Blau)", "Vernehmungsraum"],
@@ -82,10 +83,12 @@
     "Ahmarra/Interiors/AH_Z09I06_NightmareShrine": ["Akasha-Stadt (Usu)", "Albtraumschrein"],
     "Ahmarra/Interiors/AH_Z09I07_ShrineofUsuKieil": ["Akasha-Stadt (Weiß)", "Schrein von Usu Kieil"],
     "Ahmarra/Interiors/AH_Z10I01_TrenchCrossing": ["Dunkelwassergraben", "Grabenüberquerung"],
+    "Ahmarra/Interiors/AH_Z10I02_UnderwaterCrevice": ["Dunkelwassergraben", "Unterwasserspalte"],
     "Ahmarra/Interiors/AH_Z10I03_UnderwaterVortex": ["Dunkelwassergraben", "Unterwasserstrudel"],
     "Ahmarra/Interiors/AH_Z10I04_RuinedMegalith": ["Dunkelwassergraben", "Verfallener Megalith"],
     "Ahmarra/Interiors/AH_Z10I05_SkallofWar": ["Dunkelwassergraben", "Schädalle des Krieges"],
     "Ahmarra/Interiors/AH_Z10I06_SecondCrossing": ["Dunkelwassergraben", "Zweite Überquerung"],
     "Ahmarra/Interiors/AH_Z10I07_SkallofJudgement": ["Dunkelwassergraben", "Schädalle des Urteils"],
-    "Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard": ["Dunkelwassergraben", "Schädalle des Urteils (Herausforderung)"]
+    "Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard": ["Dunkelwassergraben", "Schädalle des Urteils (Herausforderung)"],
+    "Ahmarra/Interiors/AH_Z10I14_CloudedPassage": ["Dunkelwassergraben", "Wolkige Passage"]
 }
