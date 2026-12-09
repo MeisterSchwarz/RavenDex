@@ -18,6 +18,14 @@ KR_Bee_Warrior_H:
   schools: [ice]
   locations:
     - Khrysalis/KR_Z03_LastWood
+KR_DamdinBazar_A_Bossfight:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I04_UmbraGuardTent
+KR_Dog_Warlord_A_BossFight:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_I11_Keep
 KR_Dog_Warlord_A_BossfightSP:
   schools: [death]
   locations:
@@ -61,6 +69,14 @@ KR_Milipede_Warrior_C:
   schools: [fire]
   locations:
     - Khrysalis/KR_Z03_LastWood
+KR_Moth_Priest_B:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z02_HiddenCave
+KR_Rhino_Thrall_A:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_I13_HornedBarracks
 KR_Shdweave_Lord_B:
   schools: [storm]
   locations:
@@ -71,6 +87,10 @@ KR_Shdweave_Warrior_A:
     - Khrysalis/KR_Z03_LastWood
     - Khrysalis/Interiors/KR_Z03_I05_UmbraTent
     - Khrysalis/Interiors/KR_Z03_WeaponTent_Int
+KR_Shdweave_Warrior_D:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_I13_HornedBarracks
 KR_Shdweave_Warrior_F:
   schools: [balance]
   locations:
@@ -85,7 +105,17 @@ KR_Spider_Giant_A:
     - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_01
     - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_02
     - Khrysalis/Interiors/KR_Z00_I03_Bastion_TowerofSilence
+KR_Zebra_Thrall_A:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_I06_Barracks
+KR_Zebra_Thrall_A_Boss_Minion:
+  ref: KR_Zebra_Thrall_A
 KR_Treant_Tormented_B:
   schools: [death]
   locations:
     - Khrysalis/KR_Z04_TyrianGorge
+Tutorial-Pacts-Weaver:
+  schools: [myth]
+  locations:
+    - Khrysalis/KR_Tutorial_Tower

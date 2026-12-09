@@ -26,6 +26,8 @@ Khrysalis/Interiors/KR_Z02_Grotto: {}
 Khrysalis/Interiors/KR_Z02_HiddenCave: {}
 Khrysalis/Interiors/KR_Z02_Honeymill: {}
 Khrysalis/Interiors/KR_Z02_I02_HornetTower: {}
+Khrysalis/Interiors/KR_Z02_I04_BeeHouseA:
+  repeatable: false
 Khrysalis/Interiors/KR_Z02_I07_Treasure: {}
 Khrysalis/Interiors/KR_Z02_I08_QueenCine: {}
 Khrysalis/Interiors/KR_Z02_I09_ThroneRoom: {}
@@ -33,11 +35,15 @@ Khrysalis/Interiors/KR_Z02_I10_WaterCave: {}
 Khrysalis/Interiors/KR_Z02_KhazriCave: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01: {}
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_02: {}
-Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_03: {}
+Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_03:
+  ref: Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_02
 Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_A: {}
-Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_B: {}
+Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_B:
+  ref: Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_A
+Khrysalis/Interiors/KR_Z02_StingersCave: {}
 Khrysalis/Interiors/KR_Z02_VespaCave: {}
 Khrysalis/Interiors/KR_Z03_Cave_01: {}
+Khrysalis/Interiors/KR_Z03_Clearing_01: {}
 Khrysalis/Interiors/KR_Z03_DeathsHead_Cave_Int: {}
 Khrysalis/Interiors/KR_Z03_Foothold: {}
 Khrysalis/Interiors/KR_Z03_GlassShop: {}
@@ -54,13 +60,32 @@ Khrysalis/Interiors/KR_Z04_I03_CanyonWatchTower:
 Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_01: {}
 Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_02:
   ref: Khrysalis/Interiors/KR_Z04_I04_WinterHaloCave_01
+Khrysalis/Interiors/KR_Z04_I06_DyingSunTower: {}
+Khrysalis/Interiors/KR_Z04_I06_DyingSunTower_01:
+  ref: Khrysalis/Interiors/KR_Z04_I06_DyingSunTower
 Khrysalis/Interiors/KR_Z04_I07_AbyssalCave: {}
 Khrysalis/Interiors/KR_Z04_I08_WampyCave: {}
 Khrysalis/Interiors/KR_Z04_I09_ChiroCave: {}
 Khrysalis/Interiors/KR_Z04_I10_UgorCave: {}
 Khrysalis/Interiors/KR_Z04_Overlook: {}
+Khrysalis/Interiors/KR_Z05_BeachCave01: {}
+Khrysalis/Interiors/KR_Z05_I02_MetaChamber: {}
+Khrysalis/Interiors/KR_Z05_I03_TrainingHall: {}
+Khrysalis/Interiors/KR_Z05_I04_MessHall: {}
+Khrysalis/Interiors/KR_Z05_I06_Barracks: {}
+Khrysalis/Interiors/KR_Z05_I07_HallOfTrophies: {}
+Khrysalis/Interiors/KR_Z05_I08_InteroChamber: {}
+Khrysalis/Interiors/KR_Z05_I09_ChamberOfWeapons: {}
 Khrysalis/Interiors/KR_Z05_I10_CentralKeep: {}
-Khrysalis/Interiors/KR_Z05_I11_Keep_03: {}
+Khrysalis/Interiors/KR_Z05_I11_Keep: {}
+Khrysalis/Interiors/KR_Z05_I11_Keep_01:
+  ref: Khrysalis/Interiors/KR_Z05_I11_Keep
+Khrysalis/Interiors/KR_Z05_I11_Keep_02:
+  ref: Khrysalis/Interiors/KR_Z05_I11_Keep
+Khrysalis/Interiors/KR_Z05_I11_Keep_03:
+  ref: Khrysalis/Interiors/KR_Z05_I11_Keep
+Khrysalis/Interiors/KR_Z05_I12_ManeBarracks: {}
+Khrysalis/Interiors/KR_Z05_I13_HornedBarracks: {}
 Khrysalis/Interiors/KR_Z05_Keep_04: {}
 Khrysalis/Interiors/KR_Z05_SaqqaraBird: {}
 Khrysalis/Interiors/KR_Z06_I01_BeastControl: {}

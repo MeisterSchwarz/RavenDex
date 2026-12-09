@@ -91,4 +91,5 @@ Ahmarra/Interiors/AH_Z10I07_SkallofJudgement: {}
 Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard:
   variant_of: Ahmarra/Interiors/AH_Z10I07_SkallofJudgement
   mode: challenge
+Ahmarra/Interiors/AH_Z10I08_MonsterChasm: {}
 Ahmarra/Interiors/AH_Z10I14_CloudedPassage: {}

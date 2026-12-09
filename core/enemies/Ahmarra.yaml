@@ -388,6 +388,10 @@ AH_StormTitanAvatar_01:
   schools: [myth, storm]
   locations:
     - Ahmarra/Interiors/AH_Z02I03_CollapsedBuilding
+AH_StormTitanAvatar_B_01:
+  schools: [storm]
+  locations:
+    - Ahmarra/Interiors/AH_Z10I08_MonsterChasm
 AH_StormTitanAvatar_C_01:
   schools: [storm, myth]
   locations:
