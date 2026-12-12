@@ -1,5 +1,9 @@
 KM_Prawn_Cabalist_C_01: {}
 KM_Spider_Mage_A_01: {}
+KR_Bear_Warlord_A_Bossfight:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z09_I19_TroikaPalaceDungeon
 KR_Bee_Warrior_A:
   schools: [myth]
   locations:
@@ -18,6 +22,12 @@ KR_Bee_Warrior_H:
   schools: [ice]
   locations:
     - Khrysalis/KR_Z03_LastWood
+KR_Bee_Warrior_M:
+  schools: [life]
+  locations:
+    - Khrysalis/KR_Z06_CrescentBeach
+    - Khrysalis/Interiors/KR_Z06_I05_UmbraTentSm01
+    - Khrysalis/Interiors/KR_Z06_I01_BeastTopside_01
 KR_DamdinBazar_A_Bossfight:
   schools: [myth]
   locations:
@@ -30,10 +40,35 @@ KR_Dog_Warlord_A_BossfightSP:
   schools: [death]
   locations:
     - Khrysalis/Interiors/KR_Z12_I03_Galleries
+KR_DragonBeetle_Monster_A:
+  schools: [fire]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I01_Hermitcave02
+    - Khrysalis/Interiors/KR_Z06_I02_AntLionWarren
+    - Khrysalis/Interiors/KR_Z06_I02_AntLionWarren02
+    - Khrysalis/Interiors/KR_Z06_I10_BeachCave02
+KR_Eel_Whirligig_A:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I01_BeastTopside_02
+    - Khrysalis/Interiors/KR_Z07_I15_CrabBot
+KR_Elemental_Maelstrom_B:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I09_BeachCave01
+    - Khrysalis/Interiors/KR_Z07_I13_StagTop
 KR_Elemental_Smoke_A:
   schools: [fire]
   locations:
     - Khrysalis/Interiors/KR_Z02_Honeymill
+KR_Fish_Ice_A:
+  schools: [ice]
+  locations:
+    - Khrysalis/Interiors/KR_Z10_I13_SolarArcChambIce
+KR_Flamingo_Warlord_A_Bossfight:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z10_I16_SolarArcChambShadow
 KR_Goliath_Behemoth_B:
   schools: [ice]
   locations:
@@ -42,6 +77,27 @@ KR_Goliath_Behemoth_E:
   schools: [death]
   locations:
     - Khrysalis/Interiors/KR_Z02_I08_QueenCine
+KR_Goliath_Crusher_C:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z04_I10_UgorCave
+KR_Goliath_Crusher_F:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z09_I19_TroikaPalaceDungeon
+KR_Gorilla_SpiderWitchF_B:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z10_I16_SolarArcChambShadow
+KR_Jerboa_Hunter_A:
+  schools: [balance]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I09_BeachCave01
+KR_Lice_DeepSpawn_A:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I01_BeastTopside_03
+    - Khrysalis/Interiors/KR_Z07_I17_CrabCave
 KR_Lion_Warlord_A:
   schools: [life]
   locations:
@@ -50,10 +106,46 @@ KR_Lion_Warlord_A_BossfightSP:
   schools: [life]
   locations:
     - Khrysalis/Interiors/KR_Z12_I03_Galleries
+KR_Malistare_Bossfight:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z08_I07_Dreamroom2
 KR_Mantis_HunterF_C:
   schools: [ice]
   locations:
     - Khrysalis/Interiors/KR_Z01_DoomMask
+KR_Mantis_HunterF_F:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_Keep_04
+KR_Mantis_HunterF_F_Driftwood:
+  schools: [ice]
+  locations:
+    - Khrysalis/KR_Z06_CrescentBeach
+KR_Mantis_HunterF_K:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z09_I11_GarrisonTop
+KR_Mantis_HunterF_K_LongShd:
+  schools: [death]
+  locations:
+    - Khrysalis/KR_Z10_KondhaDesert
+KR_Mantis_HunterF_P_Bossfight:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z05_SaqqaraBird
+KR_Mantis_HunterF_Y: 
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z09_I14_TroikaPalacePatronGate
+KR_Mantis_HunterF_Z:
+  schools: [ice]
+  locations:
+    - Khrysalis/KR_Z09_MantisCity
+KR_Mice_SageF_D_ElanaDarksun:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z10_I16_SolarArcChambShadow
 KR_Milipede_Warrior_A:
   schools: [myth]
   locations:
@@ -69,10 +161,46 @@ KR_Milipede_Warrior_C:
   schools: [fire]
   locations:
     - Khrysalis/KR_Z03_LastWood
+KR_MorgantheBlue_A_Bossfight:
+  schools: [ice]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom
+KR_MorgantheBnW_A_Bossfight:
+  schools: [balance]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom
+KR_MorgantheGrey_A_Bossfight:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom
+KR_MorganthePurple_A_Bossfight:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom
 KR_Moth_Priest_B:
   schools: [death]
   locations:
     - Khrysalis/Interiors/KR_Z02_HiddenCave
+KR_Nymph_DrkMage_A:
+  schools: [death]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+KR_Nymph_DrkMage_B:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+KR_Nymph_DrkMage_C:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+KR_Nymph_DrkMage_D:
+  schools: [balance]
+  locations:
+    - Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+KR_Rat_Captain_A:
+  schools: [balance]
+  locations:
+    - Khrysalis/Interiors/KR_Z06_I01_Hermitcave02
 KR_Rhino_Thrall_A:
   schools: [storm]
   locations:
@@ -99,12 +227,38 @@ KR_Shdweave_Warrior_G:
   schools: [life]
   locations:
     - Khrysalis/KR_Z04_TyrianGorge
+    - Khrysalis/Interiors/KR_Z11_I10_MagiHouseChamb03
+KR_Shdweave_Warrior_I_NightFeeder:
+  schools: [death]
+  locations:
+    - Khrysalis/KR_Z09_MantisCity
+KR_Snake_Thunder_A:
+  schools: [storm]
+  locations:
+    - Khrysalis/Interiors/KR_Z10_I11_SolarArcChambStorm
 KR_Spider_Giant_A:
   schools: [storm]
   locations:
     - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_01
     - Khrysalis/Interiors/KR_Z00_I01_WeepingTower_02
     - Khrysalis/Interiors/KR_Z00_I03_Bastion_TowerofSilence
+KR_Spider_Giant_F:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z07_I09_SerpBot
+    - Khrysalis/Interiors/KR_Z07_I07_PhoenixTop
+KR_Spider_Mage_E_DR3:
+  schools: [myth]
+  locations:
+    - Khrysalis/Interiors/KR_Z08_I08_Dreamroom3
+KR_Spider_Warrior_A_DR3:
+  schools: [fire]
+  locations:
+    - Khrysalis/Interiors/KR_Z08_I08_Dreamroom3
+KR_SprigganGisela_A_Bossfight:
+  schools: [life]
+  locations:
+    - Khrysalis/Interiors/KR_Z08_I06_Dreamroom1
 KR_Zebra_Thrall_A:
   schools: [life]
   locations:

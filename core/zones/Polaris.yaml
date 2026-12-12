@@ -4,10 +4,13 @@ Polaris/Interiors/PL_Z00_I05_TowerMid: {}
 Polaris/Interiors/PL_Z00_I05_TowerMid_B: {}
 Polaris/Interiors/PL_Z00_I05_TowerTop: {}
 Polaris/Interiors/PL_Z00_I14_Barracks_A: {}
-Polaris/Interiors/PL_Z00_I14_Barracks_B: {}
+Polaris/Interiors/PL_Z00_I14_Barracks_B:
+  ref: Polaris/Interiors/PL_Z00_I14_Barracks_A
 Polaris/Interiors/PL_Z00_MidnightInn: {}
+Polaris/Interiors/PL_Z00_MidnightInn_Hall: {}
 Polaris/Interiors/PL_Z00_OperaHouse: {}
-Polaris/Interiors/PL_Z00_Operahouse_Dressingroom: {}
+Polaris/Interiors/PL_Z00_Operahouse_Dressingroom:
+  ref: Polaris/Interiors/PL_Z00_OperaHouse
 Polaris/Interiors/PL_Z00_Palace: {}
 Polaris/Interiors/PL_Z00_Palace_02: {}
 Polaris/Interiors/PL_Z00_Palace_03: {}
@@ -15,6 +18,9 @@ Polaris/Interiors/PL_Z00_Palace_04: {}
 Polaris/Interiors/PL_Z00_Palace_04B: {}
 Polaris/Interiors/PL_Z00_TikiStockroom: {}
 Polaris/Interiors/PL_Z00_TikiTavern: {}
+Polaris/Interiors/PL_Z01_I03_HeadQuarters_A: {}
+Polaris/Interiors/PL_Z01_I03_HeadQuarters_B:
+  ref: Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
 Polaris/Interiors/PL_Z01_TorcidosOffice: {}
 Polaris/Interiors/PL_Z02_BabaYagaHut_Int: {}
 Polaris/Interiors/PL_Z02_BabaYagaStatuary: {}
@@ -56,6 +62,9 @@ Polaris/Interiors/PL_Z07_JeweledSlopes_P2: {}
 Polaris/Interiors/PL_Z07_JeweledSlopes_P3: {}
 Polaris/Interiors/PL_Z07_PL_Horizon_Hold: {}
 Polaris/Interiors/PL_Z07_SkyAnchorPeak: {}
+Polaris/Interiors/Z01_I01_PirateShip01: {}
+Polaris/Interiors/Z01_I01_PirateShip02:
+  ref: Polaris/Interiors/Z01_I01_PirateShip01
 Polaris/Interiors/Z01_I02_LaNettoyage: {}
 Polaris/Interiors/Z01_I06b_Cellblock: {}
 Polaris/Interiors/Z01_I06_Basstille: {}

@@ -11,6 +11,7 @@ WizardCity/Interiors/WC_AltarChamber: {}
 WizardCity/Interiors/WC_CastleTours: {}
 WizardCity/Interiors/WC_Fire_Cave: {}
 WizardCity/Interiors/WC_Hatchery: {}
+WizardCity/Interiors/WC_Headmaster_CabinetOfWonders: {}
 WizardCity/Interiors/WC_Headmaster_Tower: {}
 WizardCity/Interiors/WC_Headmistress_House: {}
 WizardCity/Interiors/WC_Housing_Dorm_Interior: {}
@@ -43,6 +44,8 @@ WizardCity/WC_Golem_Tower: {}
 WizardCity/WC_Hub: {}
 WizardCity/WC_NightSide: {}
 WizardCity/WC_Ravenwood: {}
+WizardCity/WC_Ravenwood_Graduation:
+  repeatable: false
 WizardCity/WC_Ravenwood_Teleporter: {}
 WizardCity/WC_Shop_Area: {}
 WizardCity/WC_Streets/Interiors/WC_Colossus_Balcony: {}

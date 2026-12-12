@@ -1,6 +1,11 @@
 {
+    "PL_Monquistan_Captain": "Kapitän Loranzo",
     "PL_Monquistan_Soldier_A": "Seehennen-Pirat",
+    "PL_Monquistan_Soldier_B": "Erster Maat Kranichschwanz",
+    "PL_Penguin_Inspector": "Inspektor Cluso",
     "PL_Penguin_Officer_A": "Wachbrigadier",
     "PL_Penguin_Officer_C": "Generalinspektor",
-    "PL_Penguin_Officer_D": "Kommisionär Maladay"
+    "PL_Penguin_Officer_C02": "Generalinspektor",
+    "PL_Penguin_Officer_D": "Kommisionär Maladay",
+    "PL_Polar_Bear_Solider_H": "Feldmarschall Kamenski"
 }

@@ -4,6 +4,11 @@
     "aura_counter": "Positive Aura: {spell:Monster Mash} gibt dem Zaubernden zwei Schadensschwächen (je −50 %).",
     "harmful_aura_counter": "Schädliche Aura auf den Präzeptor: {spell:Poison (Tier 3b)} auf den Zaubernden."
   },
+  "AH_StormTitanAvatar_B_01": {
+    "opening_aura": "Zu Beginn von Runde 1 erhält Spieler 1 eine Aura mit −100 % Schaden.",
+    "aura_after_attack": "Greift ein anderer Spieler an, erhält dieser die Aura in der nächsten Runde.",
+    "revive_without_aura": "Wird Nahn Sapwe besiegt, während kein Spieler die Aura hat, belebt er sich mit vollen Lebenspunkten wieder."
+  },
   "AH_StormTitanAvatar_C_05": {
     "opening_global": "Zu Kampfbeginn wirkt {fire_judge} einen Globalzauber, der vom gewählten Professor abhängt.",
     "objections": "Die Richter erheben bei bestimmten Aktionen Einwände. Ob einem Einwand stattgegeben wird oder er überstimmt wird, ist zufällig. Bei „Stattgegeben“ folgt der Konter. Bei „Überstimmt“ entfällt er, und dieser Einwand löst für den restlichen Kampf nicht mehr aus.",

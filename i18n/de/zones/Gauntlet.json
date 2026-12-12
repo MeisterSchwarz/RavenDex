@@ -1,4 +1,7 @@
 {
+  "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01": ["Nachtmoor-Herausforderung", "Nachtmoor-Untiefen"],
+  "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02": ["Nachtmoor-Herausforderung", "Nachtmoor-Sümpfe"],
+  "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03": ["Nachtmoor-Herausforderung", "Zerstörtes Flussboot"],
   "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01": "Große Turnierarena",
   "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02": ["Große Turnierarena", "Zelt von Sir Lyonel"],
   "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_03": ["Große Turnierarena", "Zelt von Lady Tanselle"],

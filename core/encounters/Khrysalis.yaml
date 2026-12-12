@@ -1,0 +1,12 @@
+baumwurzeln:
+  enemies:
+    - KR_Nymph_DrkMage_A
+    - KR_Nymph_DrkMage_B
+    - KR_Nymph_DrkMage_C
+    - KR_Nymph_DrkMage_D
+morganthe:
+  enemies:
+    - KR_MorgantheBlue_A_Bossfight
+    - KR_MorgantheBnW_A_Bossfight
+    - KR_MorgantheGrey_A_Bossfight
+    - KR_MorganthePurple_A_Bossfight

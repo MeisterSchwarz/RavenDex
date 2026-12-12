@@ -1,7 +1,22 @@
+PL_Monquistan_Captain:
+  schools: [balance]
+  locations:
+    - Polaris/Interiors/Z01_I01_PirateShip02
 PL_Monquistan_Soldier_A:
   schools: [myth]
   locations:
     - Polaris/Interiors/PL_Z01_TorcidosOffice
+    - Polaris/Interiors/Z01_I01_PirateShip01
+    - Polaris/Interiors/Z01_I01_PirateShip02
+PL_Monquistan_Soldier_B:
+  schools: [life]
+  locations:
+    - Polaris/Interiors/Z01_I01_PirateShip02
+PL_Penguin_Inspector:
+  schools: [fire]
+  locations:
+    - Polaris/Interiors/PL_Z00_MidnightInn_Hall
+    - Polaris/Interiors/PL_Z01_I03_HeadQuarters_B
 PL_Penguin_Officer_A:
   schools: [storm]
   locations:
@@ -9,8 +24,19 @@ PL_Penguin_Officer_A:
 PL_Penguin_Officer_C:
   schools: [storm]
   locations:
+    - Polaris/Interiors/PL_Z00_MidnightInn_Hall
     - Polaris/Interiors/PL_Z00_FirstPrecinct
+    - Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
+    - Polaris/Interiors/PL_Z01_I03_HeadQuarters_B
+PL_Penguin_Officer_C02
+  ref: PL_Penguin_Officer_C
+  locations:
+    - Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
 PL_Penguin_Officer_D:
   schools: [myth]
   locations:
     - Polaris/Interiors/PL_Z00_FirstPrecinct
+PL_Polar_Bear_Solider_H:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z00_I14_Barracks_B
