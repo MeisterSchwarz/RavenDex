@@ -43,12 +43,12 @@ Polaris/Interiors/PL_Z02_MammothCave01: {}
 Polaris/Interiors/PL_Z02_ScaryMonsterLair: {}
 Polaris/Interiors/PL_Z02_Snowbeard: {}
 Polaris/Interiors/PL_Z03I02_SunlessTempleMid:
-  ref: PL_Z03I04_SunlessShrineEnt
+  ref: Polaris/Interiors/PL_Z03I04_SunlessShrineEnt
 Polaris/Interiors/PL_Z03I03_SunlessTempleTop:
-  ref: PL_Z03I04_SunlessShrineEnt
+  ref: Polaris/Interiors/PL_Z03I04_SunlessShrineEnt
 Polaris/Interiors/PL_Z03I04_SunlessShrineEnt: {}
 Polaris/Interiors/PL_Z03I05_AuroracleChamber:
-  ref: PL_Z03I04_SunlessShrineEnt
+  ref: Polaris/Interiors/PL_Z03I04_SunlessShrineEnt
 Polaris/Interiors/PL_Z03_MommothCave02: {}
 Polaris/Interiors/PL_Z04_BeastMaster01: {}
 Polaris/Interiors/PL_Z04_BeastMaster02:
