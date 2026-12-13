@@ -1,4 +1,10 @@
 {
+    "PL_BabaYaga_A": "Baba Yaga",
+    "PL_BabaYaga_Minotaur": "Minotaurenstatue",
+    "PL_Bear_Tweedle_A": "Tajniak",
+    "PL_Bear_Tweedle_B": "Jawniak",
+    "PL_Mammoth_A": "Mammut-Grobian",
+    "PL_Mammoth_B": "Bullemoth",
     "PL_Monquistan_Captain": "Kapitän Loranzo",
     "PL_Monquistan_Soldier_A": "Seehennen-Pirat",
     "PL_Monquistan_Soldier_B": "Erster Maat Kranichschwanz",
@@ -7,5 +13,7 @@
     "PL_Penguin_Officer_C": "Generalinspektor",
     "PL_Penguin_Officer_C02": "Generalinspektor",
     "PL_Penguin_Officer_D": "Kommisionär Maladay",
-    "PL_Polar_Bear_Solider_H": "Feldmarschall Kamenski"
+    "PL_Polar_Bear_Solider_H": "Feldmarschall Kamenski",
+    "PL_Seal_Soldier_B": "Stabsgefreiter Frost",
+    "PL_Troll_A": "Tundratroll"
 }

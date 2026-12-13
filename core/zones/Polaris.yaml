@@ -1,8 +1,11 @@
 Polaris/Interiors/PL_Z00_FirstPrecinct: {}
 Polaris/Interiors/PL_Z00_I05_TowerBot: {}
-Polaris/Interiors/PL_Z00_I05_TowerMid: {}
-Polaris/Interiors/PL_Z00_I05_TowerMid_B: {}
-Polaris/Interiors/PL_Z00_I05_TowerTop: {}
+Polaris/Interiors/PL_Z00_I05_TowerMid:
+  ref: Polaris/Interiors/PL_Z00_I05_TowerBot
+Polaris/Interiors/PL_Z00_I05_TowerMid_B:
+  ref: Polaris/Interiors/PL_Z00_I05_TowerBot
+Polaris/Interiors/PL_Z00_I05_TowerTop:
+  ref: Polaris/Interiors/PL_Z00_I05_TowerBot
 Polaris/Interiors/PL_Z00_I14_Barracks_A: {}
 Polaris/Interiors/PL_Z00_I14_Barracks_B:
   ref: Polaris/Interiors/PL_Z00_I14_Barracks_A
@@ -12,10 +15,14 @@ Polaris/Interiors/PL_Z00_OperaHouse: {}
 Polaris/Interiors/PL_Z00_Operahouse_Dressingroom:
   ref: Polaris/Interiors/PL_Z00_OperaHouse
 Polaris/Interiors/PL_Z00_Palace: {}
-Polaris/Interiors/PL_Z00_Palace_02: {}
-Polaris/Interiors/PL_Z00_Palace_03: {}
-Polaris/Interiors/PL_Z00_Palace_04: {}
-Polaris/Interiors/PL_Z00_Palace_04B: {}
+Polaris/Interiors/PL_Z00_Palace_02:
+  ref: Polaris/Interiors/PL_Z00_Palace
+Polaris/Interiors/PL_Z00_Palace_03: 
+  ref: Polaris/Interiors/PL_Z00_Palace
+Polaris/Interiors/PL_Z00_Palace_04: 
+  ref: Polaris/Interiors/PL_Z00_Palace
+Polaris/Interiors/PL_Z00_Palace_04B:
+  ref: Polaris/Interiors/PL_Z00_Palace
 Polaris/Interiors/PL_Z00_TikiStockroom: {}
 Polaris/Interiors/PL_Z00_TikiTavern: {}
 Polaris/Interiors/PL_Z01_I03_HeadQuarters_A: {}
@@ -24,26 +31,39 @@ Polaris/Interiors/PL_Z01_I03_HeadQuarters_B:
 Polaris/Interiors/PL_Z01_TorcidosOffice: {}
 Polaris/Interiors/PL_Z02_BabaYagaHut_Int: {}
 Polaris/Interiors/PL_Z02_BabaYagaStatuary: {}
-Polaris/Interiors/PL_Z02_BabaYagaStatuary02: {}
+Polaris/Interiors/PL_Z02_BabaYagaStatuary02:
+  ref: Polaris/Interiors/PL_Z02_BabaYagaStatuary
+Polaris/Interiors/PL_Z02_BridgeControl: {}
 Polaris/Interiors/PL_Z02_BullhemothCave: {}
+Polaris/Interiors/PL_Z02_Detolli: {}
+Polaris/Interiors/PL_Z02_Detolli02:
+  ref: Polaris/Interiors/PL_Z02_Detolli
 Polaris/Interiors/PL_Z02_MadnessMountian_A: {}
 Polaris/Interiors/PL_Z02_MammothCave01: {}
 Polaris/Interiors/PL_Z02_ScaryMonsterLair: {}
 Polaris/Interiors/PL_Z02_Snowbeard: {}
-Polaris/Interiors/PL_Z03I02_SunlessTempleMid: {}
-Polaris/Interiors/PL_Z03I03_SunlessTempleTop: {}
+Polaris/Interiors/PL_Z03I02_SunlessTempleMid:
+  ref: PL_Z03I04_SunlessShrineEnt
+Polaris/Interiors/PL_Z03I03_SunlessTempleTop:
+  ref: PL_Z03I04_SunlessShrineEnt
 Polaris/Interiors/PL_Z03I04_SunlessShrineEnt: {}
-Polaris/Interiors/PL_Z03I05_AuroracleChamber: {}
+Polaris/Interiors/PL_Z03I05_AuroracleChamber:
+  ref: PL_Z03I04_SunlessShrineEnt
 Polaris/Interiors/PL_Z03_MommothCave02: {}
 Polaris/Interiors/PL_Z04_BeastMaster01: {}
-Polaris/Interiors/PL_Z04_BeastMaster02: {}
-Polaris/Interiors/PL_Z04_BeastMaster03: {}
+Polaris/Interiors/PL_Z04_BeastMaster02:
+  ref: Polaris/Interiors/PL_Z04_BeastMaster01
+Polaris/Interiors/PL_Z04_BeastMaster03:
+  ref: Polaris/Interiors/PL_Z04_BeastMaster01
 Polaris/Interiors/PL_Z04_Cave01: {}
 Polaris/Interiors/PL_Z04_MayorsHouse: {}
-Polaris/Interiors/PL_Z04_MayorsHouse02: {}
+Polaris/Interiors/PL_Z04_MayorsHouse02:
+  ref: Polaris/Interiors/PL_Z04_MayorsHouse
+Polaris/Interiors/PL_Z04_NostradonimusHouse: {}
 Polaris/Interiors/PL_Z05_MammothCave03: {}
 Polaris/Interiors/PL_Z05_MineDocks: {}
-Polaris/Interiors/PL_Z05_MineLiftChamber: {}
+Polaris/Interiors/PL_Z05_MineLiftChamber:
+  ref: Polaris/Interiors/PL_Z05_MineLiftChamber_B
 Polaris/Interiors/PL_Z05_MineLiftChamber_B: {}
 Polaris/Interiors/PL_Z05_PebbleTrough: {}
 Polaris/Interiors/PL_Z05_PitBossLair: {}
@@ -66,11 +86,15 @@ Polaris/Interiors/Z01_I01_PirateShip01: {}
 Polaris/Interiors/Z01_I01_PirateShip02:
   ref: Polaris/Interiors/Z01_I01_PirateShip01
 Polaris/Interiors/Z01_I02_LaNettoyage: {}
-Polaris/Interiors/Z01_I06b_Cellblock: {}
 Polaris/Interiors/Z01_I06_Basstille: {}
-Polaris/Interiors/Z01_I07_CellblockA: {}
-Polaris/Interiors/Z01_I08_CellblockB: {}
-Polaris/Interiors/Z01_I09_CellblockC: {}
+Polaris/Interiors/Z01_I06b_Cellblock:
+  ref: Polaris/Interiors/Z01_I10_ProcessingWard
+Polaris/Interiors/Z01_I07_CellblockA:
+  ref: Polaris/Interiors/Z01_I10_ProcessingWard
+Polaris/Interiors/Z01_I08_CellblockB:
+  ref: Polaris/Interiors/Z01_I10_ProcessingWard
+Polaris/Interiors/Z01_I09_CellblockC:
+  ref: Polaris/Interiors/Z01_I10_ProcessingWard
 Polaris/Interiors/Z01_I10_ProcessingWard: {}
 Polaris/Interiors/Z03_AlornasCave: {}
 Polaris/Interiors/Z03_GroffsCave: {}

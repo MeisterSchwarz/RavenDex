@@ -1,3 +1,28 @@
+PL_BabaYaga_A:
+  schools: [myth]
+  locations:
+    - Polaris/Interiors/PL_Z02_BabaYagaStatuary02
+PL_BabaYaga_Minotaur:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z02_BabaYagaStatuary02
+PL_Bear_Tweedle_A:
+  schools: [life]
+  locations:
+    - Polaris/Interiors/PL_Z03I02_SunlessTempleMid
+PL_Bear_Tweedle_B:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z03I02_SunlessTempleMid
+PL_Mammoth_A:
+  schools: [ice]
+  locations:
+    - Polaris/PL_Z02_ForlornTaig
+    - Polaris/Interiors/PL_Z02_BullhemothCave
+PL_Mammoth_B:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z02_BullhemothCave
 PL_Monquistan_Captain:
   schools: [balance]
   locations:
@@ -28,7 +53,7 @@ PL_Penguin_Officer_C:
     - Polaris/Interiors/PL_Z00_FirstPrecinct
     - Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
     - Polaris/Interiors/PL_Z01_I03_HeadQuarters_B
-PL_Penguin_Officer_C02
+PL_Penguin_Officer_C02:
   ref: PL_Penguin_Officer_C
   locations:
     - Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
@@ -40,3 +65,11 @@ PL_Polar_Bear_Solider_H:
   schools: [death]
   locations:
     - Polaris/Interiors/PL_Z00_I14_Barracks_B
+PL_Seal_Soldier_B:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z00_Palace_04
+PL_Troll_A:
+  schools: [storm]
+  locations:
+    - Polaris/PL_Z02_ForlornTaig

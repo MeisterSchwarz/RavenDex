@@ -9,7 +9,13 @@ KrokBurly-Ice-L03-1:
     fire: 20
 KrokPharaoh-FireBird-L02: {}
 KrokPharaoh-StormCloth-L03: {}
-KrokSalamander-Fire-L02: {}
+KrokSalamander-Fire-L02:
+  schools: [fire]
+  locations:
+    - Krokotopia/KT_Pyramid/KT_Hall
+  affinities:
+    ice: 10
+    fire: -10
 KrokSalamander-Ice-Ghost-L02: {}
 KrokSalamander-Storm-L03: {}
 Spider-Crystal-L16:

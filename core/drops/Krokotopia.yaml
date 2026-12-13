@@ -1,0 +1,41 @@
+KrokSalamander-Fire-L02:
+  boots:
+    - item: sphinxs_footwraps
+      total: 1
+      rolls: 36
+  hats:
+    - item: cap_of_oasis
+      total: 1
+      rolls: 36
+    - item: cowl_of_summertime
+      total: 1
+      rolls: 36
+    - item: helm_of_refuge
+      total: 1
+      rolls: 36
+  reagents:
+    - item: pyrite
+      total: 3
+      rolls: 36
+    - item: spider_silk
+      total: 1
+      rolls: 36
+  rings:
+    - item: superstitious_band
+      total: 2
+      rolls: 36
+  seeds:
+    - item: pink_dandelion
+      total: 1
+      rolls: 36
+  snacks:
+    - item: cracker
+      total: 2
+      rolls: 36
+    - item: green_grapes
+      total: 2
+      rolls: 36
+    - item: tiny_fish
+      total: 2
+      rolls: 36
+  gold: [4, 9]
