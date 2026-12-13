@@ -31,6 +31,7 @@
   "Krokotopia/KT_Pyramid/KT_Chamber": "Kammer des Feuers",
   "Krokotopia/KT_Pyramid/KT_Hall": "Königliche Halle",
   "Krokotopia/KT_Pyramid/KT_PalaceOfFire": "Palast des Feuers",
+  "Krokotopia/KT_Tomb/Interiors/KT_TombOfSutekh": ["Djeserit-Familiengruft", "Grab des Sutekh"],
   "Krokotopia/KT_Tomb/KT_DjeseritTomb": "Djeserit-Familiengruft",
   "Krokotopia/KT_Tomb/KT_WellOfSpirits": "Brunnen der Geister",
   "Krokotopia/KT_WorldTeleporter": ["Die Oase", "Teleporter"]

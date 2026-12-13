@@ -1,0 +1,93 @@
+PL_Penguin_Officer_A:
+  pets:
+    - item: nodori_winged_ram
+      total: 1
+      rolls: 40
+  reagents:
+    - item: aether
+      total: 1
+      rolls: 40
+    - item: agave_leaves
+      total: 2
+      rolls: 40
+    - item: aquamarine
+      total: 2
+      rolls: 40
+    - item: astral_shard
+      total: 2
+      rolls: 40
+    - item: fish_fin
+      total: 5
+      rolls: 40
+    - item: golden_pearl
+      total: 1
+      rolls: 40
+    - item: mithril
+      total: 3
+      rolls: 40
+    - item: scales
+      total: 4
+      rolls: 40
+    - item: silver
+      total: 1
+      rolls: 40
+    - item: steel
+      total: 4
+      rolls: 40
+    - item: sunstone
+      total: 3
+      rolls: 40
+    - item: tungsten
+      total: 3
+      rolls: 40
+    - item: turquoise
+      total: 2
+      rolls: 40
+    - item: vine
+      total: 1
+      rolls: 40
+  seeds:
+    - item: blue_huckleberries
+      total: 2
+      rolls: 40
+    - item: red_huckleberries
+      total: 1
+      rolls: 40
+  snacks:
+    - item: beast_wellington
+      total: 2
+      rolls: 40
+    - item: chalupacabra
+      total: 1
+      rolls: 40
+    - item: eye_candy
+      total: 1
+      rolls: 40
+    - item: mustachios
+      total: 1
+      rolls: 40
+    - item: penne_dreadful
+      total: 2
+      rolls: 40
+    - item: polaris_fries
+      total: 3
+      rolls: 40
+    - item: rhubarbed_wire
+      total: 1
+      rolls: 40
+    - item: satyr_chow
+      total: 2
+      rolls: 40
+    - item: ships_n_queso
+      total: 1
+      rolls: 40
+  treasurecards:
+    - item: frostfang
+      total: 1
+      rolls: 40
+    - item: mutate_bird_ice
+      total: 1
+      rolls: 40
+    - item: mutate_cat_ice
+      total: 1
+      rolls: 40

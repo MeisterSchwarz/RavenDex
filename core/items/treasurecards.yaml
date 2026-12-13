@@ -1,8 +1,11 @@
 death_trap: {}
 feint:
     school: death
+frostfang: {}
 ice_trap:
     school: ice
+mutate_bird_ice: {}
+mutate_cat_ice: {}
 ra: {}
 spirit_trap:
     school: balance

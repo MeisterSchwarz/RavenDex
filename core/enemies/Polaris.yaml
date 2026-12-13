@@ -46,6 +46,10 @@ PL_Penguin_Officer_A:
   schools: [storm]
   locations:
     - Polaris/PL_Z01_Harbor
+  affinities:
+    myth: 45
+    life: 45
+    storm: -40
 PL_Penguin_Officer_C:
   schools: [storm]
   locations:

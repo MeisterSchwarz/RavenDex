@@ -1,7 +1,10 @@
 {
     "death_trap": "Todesfalle",
     "feint": "Täuschen",
+    "frostfang": "Frostzahntiger",
     "ice_trap": "Eisfalle",
+    "mutate_bird_ice": "Vogel: Mutatio! (Eis)",
+    "mutate_cat_ice": "Katze: Mutatio! (Eis)",
     "ra": "Ra",
     "spirit_trap": "Geisterfalle",
     "storm_trap": "Sturmfalle"
