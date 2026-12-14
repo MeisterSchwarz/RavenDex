@@ -1,0 +1,187 @@
+MR_Ophidian_Soldier_A_01:
+  hats:
+    - item: zruvan_helmet_of_demise
+      total: 1
+      rolls: 45
+  jewels:
+    - item: polished_blocking_amethyst_11
+      total: 1
+      rolls: 45
+    - item: polished_blocking_jade_11
+      total: 1
+      rolls: 45
+    - item: polished_blocking_peridot_11
+      total: 1
+      rolls: 45
+    - item: polished_defense_jade_41
+      total: 1
+      rolls: 45
+    - item: polished_defense_sapphire_41
+      total: 1
+      rolls: 45
+    - item: polished_health_opal_86
+      total: 1
+      rolls: 45
+    - item: polished_health_opal_88
+      total: 1
+      rolls: 45
+    - item: polished_health_opal_91
+      total: 1
+      rolls: 45
+    - item: polished_mana_opal_40
+      total: 2
+      rolls: 45
+  reagents:
+    - item: agave_leaves
+      total: 1
+      rolls: 45
+    - item: aquamarine
+      total: 3
+      rolls: 45
+    - item: glass_sliver
+      total: 1
+      rolls: 45
+    - item: iridium
+      total: 1
+      rolls: 45
+    - item: scales
+      total: 5
+      rolls: 45
+    - item: silver
+      total: 2
+      rolls: 45
+    - item: stardust
+      total: 1
+      rolls: 45
+    - item: sunstone
+      total: 6
+      rolls: 45
+    - item: tungsten
+      total: 4
+      rolls: 45
+    - item: turquoise
+      total: 1
+      rolls: 45
+  seeds:
+    - item: baby_carrots
+      total: 1
+      rolls: 45
+    - item: boiled_peanuts
+      total: 1
+      rolls: 45
+    - item: bread_fruit_bush
+      total: 1
+      rolls: 45
+    - item: cornbread_fruit_bush
+      total: 1
+      rolls: 45
+    - item: deadly_fly_trap
+      total: 1
+      rolls: 45
+    - item: fish_on_a_vine
+      total: 1
+      rolls: 45
+    - item: golden_couch_potatoes
+      total: 1
+      rolls: 45
+    - item: grapes_of_wrath
+      total: 2
+      rolls: 45
+    - item: ivy_league
+      total: 1
+      rolls: 45
+    - item: pink_huckleberries
+      total: 1
+      rolls: 45
+    - item: prickly_bear_cactus
+      total: 1
+      rolls: 45
+    - item: red_couch_potatoes
+      total: 1
+      rolls: 45
+    - item: red_huckleberries
+      total: 2
+      rolls: 45
+    - item: white_laugh-o-dil
+      total: 1
+      rolls: 45
+    - item: white_tiger_lily
+      total: 1
+      rolls: 45
+    - item: yellow_bell_pepper
+      total: 1
+      rolls: 45
+  snacks:
+    - item: antheneum_delight
+      total: 1
+      rolls: 45
+    - item: aztecan_hot_chocolate
+      total: 1
+      rolls: 45
+    - item: beast_wellington
+      total: 3
+      rolls: 45
+    - item: beetle_cream_soda
+      total: 1
+      rolls: 45
+    - item: bread_fruit_fruit
+      total: 1
+      rolls: 45
+    - item: chalupacabra
+      total: 4
+      rolls: 45
+    - item: eye_candy
+      total: 2
+      rolls: 45
+    - item: fern_jelly
+      total: 1
+      rolls: 45
+    - item: frosty_sugar_cubes
+      total: 2
+      rolls: 45
+    - item: hard_boiled_beetle_eggs
+      total: 1
+      rolls: 45
+    - item: hot_cross_buns
+      total: 1
+      rolls: 45
+    - item: mustachios
+      total: 4
+      rolls: 45
+    - item: satyr_chow
+      total: 2
+      rolls: 45
+    - item: ships_n_queso
+      total: 1
+      rolls: 45
+    - item: veggie_juice
+      total: 1
+      rolls: 45
+  treasurecards:
+    - item: blue_phoenix
+      total: 1
+      rolls: 45
+    - item: combustion
+      total: 1
+      rolls: 45
+    - item: crystal_spider
+      total: 1
+      rolls: 45
+    - item: firespear
+      total: 1
+      rolls: 45
+    - item: kabatic_wind
+      total: 1
+      rolls: 45
+    - item: icespear
+      total: 1
+      rolls: 45
+    - item: lifespear
+      total: 1
+      rolls: 45
+    - item: shock_colossus
+      total: 1
+      rolls: 45
+    - item: yellow_troll
+      total: 2
+      rolls: 45

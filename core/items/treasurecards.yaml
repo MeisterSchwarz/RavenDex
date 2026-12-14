@@ -1,13 +1,21 @@
+blue_phoenix: {}
+combustion: {}
+crystal_spider: {}
 death_trap: {}
 feint:
     school: death
 frostfang: {}
+kabatic_wind: {}
+icespear: {}
 ice_trap:
     school: ice
+lifespear: {}
 mutate_bird_ice: {}
 mutate_cat_ice: {}
 ra: {}
+shock_colossus: {}
 spirit_trap:
     school: balance
 storm_trap:
     school: storm
+yellow_troll: {}

@@ -1,11 +1,20 @@
 {
+    "blue_phoenix": "Blauer Phönix",
+    "combustion": "Verbrennung",
+    "crystal_spider": "Kristallspinne",
     "death_trap": "Todesfalle",
     "feint": "Täuschen",
+    "firespear": "Feuerspeer",
     "frostfang": "Frostzahntiger",
+    "kabatic_wind": "Senkböe",
+    "icespear": "Eisspeer",
     "ice_trap": "Eisfalle",
+    "lifespear": "Lebensspeer",
     "mutate_bird_ice": "Vogel: Mutatio! (Eis)",
     "mutate_cat_ice": "Katze: Mutatio! (Eis)",
     "ra": "Ra",
+    "shock_colossus": "Schockkoloss",
     "spirit_trap": "Geisterfalle",
-    "storm_trap": "Sturmfalle"
+    "storm_trap": "Sturmfalle",
+    "yellow_troll": "Gelber Troll"
 }
