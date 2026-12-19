@@ -1,4 +1,152 @@
-KT_SE_Elemental_MudBall_A_02:
+KT_SE_Chameleon_Split_B_01:
+  music_scrolls:
+    - item: selenopolis_blended_grove_theme
+      total: 1
+      rolls: 70
+    - item: selenopolis_boss_combat_theme
+      total: 2
+      rolls: 70
+    - item: selenopolis_combat_theme
+      total: 5
+      rolls: 70
+    - item: selenopolis_field_of_reeds_theme
+      total: 2
+      rolls: 70
+    - item: selenopolis_forgotten_theme
+      total: 1
+      rolls: 70
+    - item: selenopolis_garden_combat_theme
+      total: 3
+      rolls: 70
+    - item: selenopolis_garden_theme
+      total: 1
+      rolls: 70
+    - item: selenopolis_marketplace_com_theme
+      total: 1
+      rolls: 70
+    - item: selenopolis_marketplace_theme
+      total: 2
+      rolls: 70
+    - item: selenopolis_theme
+      total: 1
+      rolls: 70
+  reagents:
+    - item: bone
+      total: 1
+      rolls: 70
+    - item: brass
+      total: 2
+      rolls: 70
+    - item: bronze_gear
+      total: 1
+      rolls: 70
+    - item: cobalt
+      total: 1
+      rolls: 70
+    - item: copper
+      total: 1
+      rolls: 70
+    - item: ectoplasm
+      total: 1
+      rolls: 70
+    - item: lead
+      total: 3
+      rolls: 70
+    - item: nickel
+      total: 1
+      rolls: 70
+    - item: pyrite
+      total: 1
+      rolls: 70
+    - item: scales
+      total: 2
+      rolls: 70
+    - item: turmeric
+      total: 1
+      rolls: 70
+  snacks:
+    - item: ape_grapes
+      total: 1
+      rolls: 70
+    - item: bread
+      total: 1
+      rolls: 70
+    - item: cherry_pie
+      total: 1
+      rolls: 70
+    - item: fancy_pudding
+      total: 1
+      rolls: 70
+    - item: fortified_bread
+      total: 1
+      rolls: 70
+    - item: green_banana
+      total: 1
+      rolls: 70
+    - item: green_grapes
+      total: 2
+      rolls: 70
+    - item: green_jalapeno
+      total: 1
+      rolls: 70
+    - item: guava
+      total: 1
+      rolls: 70
+    - item: pb_cookie
+      total: 1
+      rolls: 70
+    - item: redskin_peanut
+      total: 1
+      rolls: 70
+    - item: rye_bread_fruit
+      total: 1
+      rolls: 70
+    - item: stuffed_bell_pepper
+      total: 1
+      rolls: 70
+    - item: tiny_pretzel
+      total: 1
+      rolls: 70
+    - item: wild_strawberry
+      total: 1
+      rolls: 70
   treasurecards:
-    - storm_trap
-    - ice_trap
+    - item: deathblade
+      total: 1
+      rolls: 70 
+    - item: death_trap
+      total: 2
+      rolls: 70 
+    - item: empower
+      total: 1
+      rolls: 70 
+    - item: feint
+      total: 1
+      rolls: 70 
+    - item: fire_trap
+      total: 1
+      rolls: 70 
+    - item: hex
+      total: 1
+      rolls: 70 
+    - item: ice_trap
+      total: 4
+      rolls: 70
+    - item: lifeblade
+      total: 1
+      rolls: 70
+    - item: reshuffle
+      total: 2
+      rolls: 70
+    - item: spirit_blade
+      total: 2
+      rolls: 70
+    - item: spirit_trap
+      total: 1
+      rolls: 70 
+    - item: stormblade
+      total: 1
+      rolls: 70 
+    - item: storm_trap
+      total: 2
+      rolls: 70 

@@ -1,0 +1,109 @@
+Oni-Jade-MSBoss-L76:
+  boots:
+    - item: gogi_berry_stained_boots
+      total: 1
+      rolls: 20
+    - item: jade_onis_boots
+      total: 1
+      rolls: 20
+    - item: slippers_of_enthusiasm
+      total: 1
+      rolls: 20
+    - item: slippers_of_inflection
+      total: 1
+      rolls: 20
+  furniture:
+    - item: adepts_socket_wrench
+      total: 1
+      rolls: 20
+    - item: mint_swirl
+      total: 1
+      rolls: 20
+      event: true
+    - item: nutcracker
+      total: 1
+      rolls: 20
+      event: true
+    - item: snowflake_wrapped_gift
+      total: 1
+      rolls: 20
+      event: true
+    - item: statue_of_koto
+      total: 1
+      rolls: 20
+    - item: yuletide_tall_keeper_aquarium
+      total: 2
+      rolls: 20
+      event: true
+    - item: yuletide_tall_small_fry_aquarium
+      total: 1
+      rolls: 20
+      event: true
+  hats:
+    - item: brooding_cap
+      total: 6
+      rolls: 20
+    - item: headwraps_of_the_zealous
+      total: 2
+      rolls: 20
+    - item: helm_of_disquiet
+      total: 3
+      rolls: 20
+    - item: jade_onis_shroud_of_nothing
+      total: 2
+      rolls: 20
+    - item: santa_hat
+      total: 1
+      rolls: 20
+      event: true
+  music_scrolls:
+    - item: carol_of_the_bells_theme
+      total: 1
+      rolls: 20
+    - item: deck_the_halls_theme
+      total: 1
+      rolls: 20
+    - item: mooshu_main_theme
+      total: 3
+      rolls: 20
+  pets:
+    - item: rescue_rover
+      total: 1
+      rolls: 20
+      event: true
+  reagents:
+    - item: cobalt
+      total: 3
+      rolls: 20
+    - item: copper
+      total: 1
+      rolls: 20
+    - item: nickel
+      total: 1
+      rolls: 20
+    - item: tin
+      total: 1
+      rolls: 20
+  robes:
+    - item: tunic_of_discontent
+      total: 1
+      rolls: 20
+    - item: vestment_of_the_lotus
+      total: 2
+      rolls: 20
+  treasurecards:
+    - item: samoorai
+      total: 5
+      rolls: 20
+    - item: to_the_jade_palace
+      total: 5
+      rolls: 20
+  wands:
+    - item: holiday_treat_wand
+      total: 1
+      rolls: 20
+      event: true
+    - item: sugar_cane_wand
+      total: 1
+      rolls: 20
+      event: true

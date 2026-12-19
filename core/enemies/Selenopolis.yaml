@@ -28,6 +28,10 @@ KT_SE_Chameleon_Split_A_01:
     ice: 15
     any: -10
     fire: -25
+KT_SE_Chameleon_Split_B_01:
+  schools: [moon]
+  locations:
+    - Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int
 KT_SE_Deity_Ra_A_01:
   affinities:
     any: -37

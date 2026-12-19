@@ -46,6 +46,10 @@ NV_Zheng_Base_A_01:
   affinities:
     death: 0
     any: -50
+Oni-Jade-MSBoss-L76:
+  schools: [life]
+  locations:
+    - MooShu/Interiors/MS_Emperor_Palace
 Samoorai-2-Ghost-Elite-L42:
   affinities:
     fire: 40
