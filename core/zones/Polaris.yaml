@@ -67,8 +67,10 @@ Polaris/Interiors/PL_Z05_MineLiftChamber:
 Polaris/Interiors/PL_Z05_MineLiftChamber_B: {}
 Polaris/Interiors/PL_Z05_PebbleTrough: {}
 Polaris/Interiors/PL_Z05_PitBossLair: {}
-Polaris/Interiors/PL_Z05_PitBossLair_B: {}
-Polaris/Interiors/PL_Z05_PitBossLair_C: {}
+Polaris/Interiors/PL_Z05_PitBossLair_B:
+  ref: Polaris/Interiors/PL_Z05_PitBossLair
+Polaris/Interiors/PL_Z05_PitBossLair_C:
+  ref: Polaris/Interiors/PL_Z05_PitBossLair
 Polaris/Interiors/PL_Z06_ColdSteel01: {}
 Polaris/Interiors/PL_Z06_GolemGarden: {}
 Polaris/Interiors/PL_Z06_Kalypso_AboveDeck: {}

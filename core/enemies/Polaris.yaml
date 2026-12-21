@@ -37,6 +37,14 @@ PL_Monquistan_Soldier_B:
   schools: [life]
   locations:
     - Polaris/Interiors/Z01_I01_PirateShip02
+PL_Moosetaur_B:
+  schools: [death]
+  locations:
+    - Polaris/Interiors/PL_Z05_PitBossLair_C
+PL_Moosetaur_D:
+  schools: [myth]
+  locations:
+    - Polaris/Interiors/PL_Z05_PitBossLair_B
 PL_Penguin_Inspector:
   schools: [fire]
   locations:
@@ -65,6 +73,18 @@ PL_Penguin_Officer_D:
   schools: [myth]
   locations:
     - Polaris/Interiors/PL_Z00_FirstPrecinct
+PL_PolarBear_Soldier_L:
+  schools: [fire]
+  locations:
+    - Polaris/Interiors/PL_Z05_PitBossLair
+PL_Polar_Bear_Ivan:
+  schools: [fire]
+  locations:
+    - Polaris/Interiors/PL_Z05_MineDocks
+  affinities:
+    fire: -80
+    storm: 40
+    ice: 40
 PL_Polar_Bear_Solider_H:
   schools: [death]
   locations:
