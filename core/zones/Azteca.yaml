@@ -22,6 +22,8 @@ Azteca/Interiors/AZ_Z01_BlackSunPyramid_Room06: {}
 Azteca/Interiors/AZ_Z01_BlackSunPyramid_Room07: {}
 Azteca/Interiors/AZ_Z01_JuraPalace_Room01: {}
 Azteca/Interiors/AZ_Z01_JuraPalace_Room02: {}
+Azteca/Interiors/AZ_Z02_GlimmeringChamber:
+  repeat: false
 Azteca/Interiors/AZ_Z02_Mine01: {}
 Azteca/Interiors/AZ_Z02_Mine01_02: {}
 Azteca/Interiors/AZ_Z02_Mine01_03: {}
@@ -45,6 +47,8 @@ Azteca/Interiors/AZ_Z04_MonquistanShipHold: {}
 Azteca/Interiors/AZ_Z04_PyramidStormEye_Room01: {}
 Azteca/Interiors/AZ_Z04_PyramidStormEye_Room02: {}
 Azteca/Interiors/AZ_Z04_PyramidStormEye_Room03: {}
+Azteca/Interiors/AZ_Z04_SwampCavern:
+  repeat: false
 Azteca/Interiors/AZ_Z04_TreeOfSecrets01: {}
 Azteca/Interiors/AZ_Z04_TreeOfSecrets02: {}
 Azteca/Interiors/AZ_Z04_TreeOfSecrets03: {}
@@ -58,6 +62,8 @@ Azteca/Interiors/AZ_Z06_HouseOfFlowers: {}
 Azteca/Interiors/AZ_Z06_WhirlpoolCave: {}
 Azteca/Interiors/AZ_Z07_Cave01: {}
 Azteca/Interiors/AZ_Z07_CipactliCave: {}
+Azteca/Interiors/AZ_Z07_Grotto_of_Wirachoca:
+  repeat: false
 Azteca/Interiors/AZ_Z07_MotherQuetzalCave: {}
 Azteca/Interiors/AZ_Z08_Cave01: {}
 Azteca/Interiors/AZ_Z08_CaveOfTzapotec: {}

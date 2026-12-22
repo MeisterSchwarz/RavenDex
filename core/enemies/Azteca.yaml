@@ -21,6 +21,10 @@ AZ-Dino-Undead-A:
     - Azteca/Interiors/AZ_Z11_Cave01
     - Azteca/Interiors/AZ_Z11_Cave02
     - Azteca/AZ_Z12_Xibalba
+AZ-Dino-Undead-C:
+  schools: [myth]
+  locations:
+    - Azteca/Interiors/AZ_Z02_GlimmeringChamber
 AZ-Dino-Undead-D:
   schools: [storm]
   locations:
@@ -63,6 +67,18 @@ AZ-Jaguar-Shaman-D:
     fire: -40
     ice: 40
     storm: 40
+AZ-Monkey-SoldierBoss-B:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z04_SwampCavern
+AZ-Monkey-Soldier-A1:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z04_SwampCavern
+AZ-Monkey-Soldier-A2:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z04_SwampCavern
 AZ-Parasaur-drkPriestF-C:
   schools: [balance]
   locations:
@@ -125,6 +141,10 @@ AZ-Pteranodon-Knight-E:
   schools: [fire]
   locations:
     - Azteca/Interiors/AZ_Z11_Cave03
+AZ-Raptor-Undead-B:
+  schools: [fire]
+  locations:
+    - Azteca/Interiors/AZ_Z02_GlimmeringChamber
 AZ-Raptor-Warrior-F:
   schools: [myth]
   locations:
@@ -203,10 +223,15 @@ AZ-Tritops-Mummy-A:
   schools: [death]
   locations:
     - Azteca/Interiors/AZ_Z08_Cave01
+AZ-Tritops-SpkChief-B:
+  schools: [ice]
+  locations:
+    - Azteca/Interiors/AZ_Z07_Grotto_of_Wirachoca
 AZ-Tritops-SpkWarrior-A:
   schools: [myth]
   locations:
     - Azteca/AZ_Z07_TierraDeBrea
+    - Azteca/Interiors/AZ_Z07_Grotto_of_Wirachoca
 AZ-Tritops-SpkWarrior-B:
   schools: [life]
   locations:
@@ -234,4 +259,3 @@ Student-Fire-PageEvent:
     ice: -11
     storm: -21
     life: -28
-

@@ -24,7 +24,7 @@
     "strategy_auras": "Nutze Auren für Verstärkungen: Sie lösen diesen Cheat nicht aus.",
     "strategy_attack": "Wenn du Charms oder Wards einsetzt, wirke vor deren Entfernung einen Angriff, um den Cheat zu verhindern.",
     "charm_ward_counter": "Wenn ein Spieler einen Charm oder Ward wirkt, entfernt der Gegner am Rundenende einen Effekt des zuletzt gewirkten Typs und heilt sich um 10 % seiner maximalen Lebenspunkte.",
-    "repeatable": "Kann mehrfach pro Runde auslösen.",
+    "repeat": "Kann mehrfach pro Runde auslösen.",
     "ignores_protection": "Aegis und Indemnity verhindern das Entfernen nicht.",
     "aura_exception": "Auren lösen diesen Cheat nicht aus.",
     "attack_exception": "Wird vor dem Entfernen des betreffenden Effekts ein Angriff gewirkt, wird der Cheat verhindert."

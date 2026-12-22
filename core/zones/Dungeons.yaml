@@ -1,7 +1,23 @@
 G14_DM/DM_Z01_CastleDarkmoor: {}
-G14_DM/DM_Z05_Library: {}
+G14_DM/DM_Z02_MainHall: {}
+G14_DM/DM_Z03_Armory:
+  ref: G14_DM/DM_Z02_MainHall
+G14_DM/DM_Z04_LandingZone2: {}
+G14_DM/DM_Z05_Library:
+  ref: G14_DM/Interiors/DM_Z05_I01_Hallway
 G14_DM/DM_Z06_Bridge: {}
 G14_DM/DM_Z07_Graveyard: {}
+G14_DM/Interiors/DM_Z04_I01_Staircase:
+  ref: G14_DM/DM_Z02_MainHall
+G14_DM/Interiors/DM_Z05_I01_Hallway: {}
+G14_DM/Interiors/DM_Z05_I02_Hallway:
+  ref: G14_DM/Interiors/DM_Z05_I01_Hallway
+G14_DM/Interiors/DM_Z05_I03_Staircase:
+  ref: G14_DM/Interiors/DM_Z05_I01_Hallway
+G14_DM/Interiors/DM_Z05_I05_Hallway:
+  ref: G14_DM/Interiors/DM_Z05_I01_Hallway
+G14_DM/Interiors/DM_Z07_I01_Observatory:
+  ref: G14_DM/DM_Z02_MainHall
 G14_DM/Interiors/DM_Z08_I01_MausoleumTop: {}
 G14_DM/Interiors/DM_Z08_I02_Mausoleum_Lower: {}
 G14_DM/Interiors/DM_Z08_I03_SkeletonKey2: {}

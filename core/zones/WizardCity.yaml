@@ -45,7 +45,7 @@ WizardCity/WC_Hub: {}
 WizardCity/WC_NightSide: {}
 WizardCity/WC_Ravenwood: {}
 WizardCity/WC_Ravenwood_Graduation:
-  repeatable: false
+  repeat: false
 WizardCity/WC_Ravenwood_Teleporter: {}
 WizardCity/WC_Shop_Area: {}
 WizardCity/WC_Streets/Interiors/WC_Colossus_Balcony: {}

@@ -40,7 +40,7 @@ DM_Shadow_Trickster_A_01:
   mechanics:
     - id: charm_ward_counter
       notes:
-        - repeatable
+        - repeat
         - ignores_protection
         - aura_exception
         - attack_exception

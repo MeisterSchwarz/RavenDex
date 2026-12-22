@@ -38,6 +38,8 @@ G14-DM-ShaneVonShane_Boss:
     death: -50
 G14-DM-Tatyana_Boss:
   schools: [sun]
+  locations:
+    - G14_DM/Interiors/DM_Z05_I05_Hallway
   affinities:
     storm: 15
     ice: 30
@@ -45,6 +47,10 @@ G14-DM-Tatyana_Boss:
     fire: -50
     myth: -30
     life: -30
+G14-DM-Vampire:
+  schools: [death]
+  locations:
+    - G14_DM/Interiors/DM_Z07_I01_Observatory
 G14-DM-Werewolf:
   affinities:
     myth: 20

@@ -27,7 +27,7 @@ Khrysalis/Interiors/KR_Z02_HiddenCave: {}
 Khrysalis/Interiors/KR_Z02_Honeymill: {}
 Khrysalis/Interiors/KR_Z02_I02_HornetTower: {}
 Khrysalis/Interiors/KR_Z02_I04_BeeHouseA:
-  repeatable: false
+  repeat: false
 Khrysalis/Interiors/KR_Z02_I07_Treasure: {}
 Khrysalis/Interiors/KR_Z02_I08_QueenCine: {}
 Khrysalis/Interiors/KR_Z02_I09_ThroneRoom: {}
