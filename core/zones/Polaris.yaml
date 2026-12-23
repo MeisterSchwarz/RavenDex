@@ -74,14 +74,18 @@ Polaris/Interiors/PL_Z05_PitBossLair_C:
 Polaris/Interiors/PL_Z06_ColdSteel01: {}
 Polaris/Interiors/PL_Z06_GolemGarden: {}
 Polaris/Interiors/PL_Z06_Kalypso_AboveDeck: {}
-Polaris/Interiors/PL_Z06_Kalypso_BelowDeck: {}
+Polaris/Interiors/PL_Z06_Kalypso_BelowDeck:
+  ref: Polaris/Interiors/PL_Z06_Kalypso_AboveDeck
 Polaris/Interiors/PL_Z06_KambataUnderwater: {}
-Polaris/Interiors/PL_Z06_KambataUnderwater02: {}
+Polaris/Interiors/PL_Z06_KambataUnderwater02:
+  ref: Polaris/Interiors/PL_Z06_KambataUnderwater
 Polaris/Interiors/PL_Z06_RasputinsLaboratory: {}
 Polaris/Interiors/PL_Z06_TitanPod: {}
 Polaris/Interiors/PL_Z07_JeweledSlopes: {}
-Polaris/Interiors/PL_Z07_JeweledSlopes_P2: {}
-Polaris/Interiors/PL_Z07_JeweledSlopes_P3: {}
+Polaris/Interiors/PL_Z07_JeweledSlopes_P2:
+  ref: Polaris/Interiors/PL_Z07_JeweledSlopes
+Polaris/Interiors/PL_Z07_JeweledSlopes_P3:
+  ref: Polaris/Interiors/PL_Z07_JeweledSlopes
 Polaris/Interiors/PL_Z07_PL_Horizon_Hold: {}
 Polaris/Interiors/PL_Z07_SkyAnchorPeak: {}
 Polaris/Interiors/Z01_I01_PirateShip01: {}
@@ -108,3 +112,4 @@ Polaris/PL_Z03_IcefallPassage: {}
 Polaris/PL_Z04_UrvilleStation: {}
 Polaris/PL_Z05_FrigidMine: {}
 Polaris/PL_Z06_KatabaIceblock: {}
+Polaris/PL_Z07_BorealisPeaks: {}

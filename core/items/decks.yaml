@@ -1,15 +1,2 @@
-ChillingAbominationBox: {}
-DoomedAbominationBox: {}
-MythicAbominationBox: {}
-PinewoodDeck: {}
-SanguineAbominationBox: {}
-ScaryAbominationBox: {}
-ScholomanticDeathDeck: {}
-ScholomanticDestructiveDeck: {}
-ScholomanticDevilishDeck: {}
-ScholomanticFortuneDeck: {}
-ScholomanticJusticeDeck: {}
-ScholomanticStrengthDeck: {}
-ScholomanticWorldlyDeck: {}
-ShockingAbominationBox: {}
-TenseAbominationBox: {}
+spirit_of_darkmoors_hand:
+  school: life

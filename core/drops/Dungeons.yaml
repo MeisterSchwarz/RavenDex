@@ -1,0 +1,58 @@
+G14-DM-Werewolf_Boss:
+  decks:
+    - group: darkmoor_t2_decks
+      total: 1
+      rolls: 2
+  hats:
+    - group: darkmoor_t3_hats
+      total: 1
+      rolls: 2
+  reagents:
+    - item: blood_moss
+      total: 1
+      rolls: 2
+    - item: bone
+      total: 1
+      rolls: 2
+    - item: bronze_gear
+      total: 1
+      rolls: 2
+    - item: deep_mushroom
+      total: 1
+      rolls: 2
+    - item: fire_blossom
+      total: 1
+      rolls: 2
+    - item: nightshade
+      total: 2
+      rolls: 2
+    - item: turquoise
+      total: 1
+      rolls: 2
+  seeds:
+    - item: angel_oak
+      total: 1
+      rolls: 2
+    - item: blue_huckleberries
+      total: 1
+      rolls: 2
+  snacks:
+    - item: honeycombs
+      total: 1
+      rolls: 2
+    - item: honey_bombs
+      total: 1
+      rolls: 2
+    - item: prickly_bear_punch
+      total: 2
+      rolls: 2
+    - item: sugar_khrystals
+      total: 1
+      rolls: 2
+    treasurecards:
+      - item: luminous_weaver
+        total: 1
+        rolls: 2
+      - item: punishment
+        total: 1
+        rolls: 2
