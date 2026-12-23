@@ -49,10 +49,10 @@ G14-DM-Werewolf_Boss:
     - item: sugar_khrystals
       total: 1
       rolls: 2
-    treasurecards:
-      - item: luminous_weaver
-        total: 1
-        rolls: 2
-      - item: punishment
-        total: 1
-        rolls: 2
+  treasurecards:
+    - item: luminous_weaver
+      total: 1
+      rolls: 2
+    - item: punishment
+      total: 1
+      rolls: 2
