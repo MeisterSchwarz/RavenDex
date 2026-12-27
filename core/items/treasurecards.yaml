@@ -1,4 +1,5 @@
 blue_phoenix: {}
+chastisement: {}
 combustion: {}
 crystal_spider: {}
 deathblade: {}
@@ -9,6 +10,7 @@ feint:
 firespear: {}
 fire_trap: {}
 frostfang: {}
+handsome_fomori: {}
 hex: {}
 kabatic_wind: {}
 icespear: {}
@@ -19,16 +21,21 @@ lifespear: {}
 luminous_weaver: {}
 mutate_bird_ice: {}
 mutate_cat_ice: {}
+poison: {}
 punishment: {}
 ra: {}
 reshuffle: {}
 samoorai: {}
 shock_colossus: {}
+sleet_storm: {}
 spirit_blade: {}
 spirit_trap:
     school: balance
 stormblade: {}
 storm_trap:
     school: storm
+sun_serpent: {}
 to_the_jade_palace: {}
+vampire: {}
+virulence: {}
 yellow_troll: {}

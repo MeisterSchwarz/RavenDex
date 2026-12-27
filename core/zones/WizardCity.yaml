@@ -58,7 +58,8 @@ WizardCity/WC_Streets/Interiors/WC_Cyclops_T1: {}
 WizardCity/WC_Streets/Interiors/WC_Cyclops_T2: {}
 WizardCity/WC_Streets/Interiors/WC_DarkCave_H1: {}
 WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesHouse: {}
-WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum: {}
+WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum:
+  ref: WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesHouse
 WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse: {}
 WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse02: {}
 WizardCity/WC_Streets/Interiors/WC_Firecat_H2: {}

@@ -11,7 +11,9 @@ Mirage/Interiors/MR_Z01_ImportantCave: {}
 Mirage/Interiors/MR_Z01_OverlordsOssuary: {}
 Mirage/Interiors/MR_Z01_TombForgotten: {}
 Mirage/Interiors/MR_Z02_Alley01: {}
-Mirage/Interiors/MR_Z02_Alley03: {}
+Mirage/Interiors/MR_Z02_Alley02: {}
+Mirage/Interiors/MR_Z02_Alley03:
+  ref: Mirage/Interiors/MR_Z02_Alley02
 Mirage/Interiors/MR_Z02_FourPoints: {}
 Mirage/Interiors/MR_Z02_MagicCarpetRide: {}
 Mirage/Interiors/MR_Z02_NorthGate: {}
@@ -23,8 +25,10 @@ Mirage/Interiors/MR_Z02_QuietBungalow: {}
 Mirage/Interiors/MR_Z02_SmugglingTunnel: {}
 Mirage/Interiors/MR_Z02_Stash: {}
 Mirage/Interiors/MR_Z02_SultFoyer: {}
+Mirage/Interiors/MR_Z02_SultOffice: {}
 Mirage/Interiors/MR_Z02_TheRoost: {}
-Mirage/Interiors/MR_Z02_TheRoost02: {}
+Mirage/Interiors/MR_Z02_TheRoost02:
+  ref: Mirage/Interiors/MR_Z02_TheRoost
 Mirage/Interiors/MR_Z02_VizierApt: {}
 Mirage/Interiors/MR_Z02_Warehouse01: {}
 Mirage/Interiors/MR_Z03_BuriedGardens: {}
@@ -38,6 +42,7 @@ Mirage/Interiors/MR_Z04_BaronsAudienceChamber: {}
 Mirage/Interiors/MR_Z04_BaronsRetreat: {}
 Mirage/Interiors/MR_Z04_CalixcoManor: {}
 Mirage/Interiors/MR_Z04_CalixcoNursery: {}
+Mirage/Interiors/MR_Z04_HallsOfConfusion: {}
 Mirage/Interiors/MR_Z04_MonguRefuge: {}
 Mirage/Interiors/MR_Z04_MottomanTreasureCave: {}
 Mirage/Interiors/MR_Z04_TowerOfBabble: {}
@@ -53,11 +58,14 @@ Mirage/Interiors/MR_Z05_TetrusPrison: {}
 Mirage/Interiors/MR_Z05_VipersDen: {}
 Mirage/Interiors/MR_Z06_ChairmanSuite: {}
 Mirage/Interiors/MR_Z06_DeepFreeze: {}
-Mirage/Interiors/MR_Z06_DeepFreeze_02: {}
-Mirage/Interiors/MR_Z06_DeepFreeze_03: {}
+Mirage/Interiors/MR_Z06_DeepFreeze_02:
+  ref: Mirage/Interiors/MR_Z06_DeepFreeze
+Mirage/Interiors/MR_Z06_DeepFreeze_03:
+  ref: Mirage/Interiors/MR_Z06_DeepFreeze
 Mirage/Interiors/MR_Z06_PrincessHovel: {}
 Mirage/Interiors/MR_Z06_RebelHQ: {}
-Mirage/Interiors/MR_Z06_RebelHQ_02: {}
+Mirage/Interiors/MR_Z06_RebelHQ_02:
+  ref: Mirage/Interiors/MR_Z06_RebelHQ
 Mirage/Interiors/MR_Z06_RotwangLab: {}
 Mirage/Interiors/MR_Z07_AliChamber: {}
 Mirage/Interiors/MR_Z07_PrivateHalls: {}

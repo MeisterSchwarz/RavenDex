@@ -1,3 +1,128 @@
+G14-DM-ArmoredVonShane_Boss:
+  boots:
+    - group: darkmoor_t3_boots
+      total: 1
+      rolls: 2
+  reagents:
+    - item: bone
+      total: 1
+      rolls: 2
+    - item: bronze_gear
+      total: 3
+      rolls: 2
+    - item: fire_blossom
+      total: 1
+      rolls: 2
+    - item: lava_lily
+      total: 1
+      rolls: 2
+    - item: ore
+      total: 1
+      rolls: 2
+    - item: turquoise
+      total: 1
+      rolls: 2
+  snacks:
+    - item: granny_snow_apple
+      total: 1
+      rolls: 2
+    - item: rye_bread_fruit
+      total: 1
+      rolls: 2
+  treasurecards:
+    - item: poison
+      total: 1
+      rolls: 2
+    - item: sun_serpent
+      total: 1
+      rolls: 2
+    - item: virulence
+      total: 1
+      rolls: 2
+G14-DM-DeathKnight_Boss:
+  amulets:
+    - group: darkmoor_t3_amulets
+      total: 1
+      rolls: 2
+  athames:
+    - group: darkmoor_t2_athames
+      total: 1
+      rolls: 2
+  reagents:
+    - item: deep_mushroom
+      total: 1
+      rolls: 2
+    - item: fossil
+      total: 1
+      rolls: 2
+    - item: lava_lily
+      total: 3
+      rolls: 2
+    - item: nightshade
+      total: 1
+      rolls: 2
+    - item: red_mandrake
+      total: 1
+      rolls: 2
+    - item: stone_block
+      total: 2
+      rolls: 2
+  seeds:
+    - item: angel_oak
+      total: 2
+      rolls: 2
+  snacks:
+    - item: desparagus_quiche
+      total: 1
+      rolls: 2
+    - item: ninja_fig_bars
+      total: 1
+      rolls: 2
+  treasurecards:
+    - item: chastisement
+      total: 1
+      rolls: 2
+    - item: vampire
+      total: 1
+      rolls: 2
+G14-DM-Ghoul_Boss:
+  reagents:
+    - item: black_lotus
+      total: 1
+      rolls: 1
+    - item: deep_mushroom
+      total: 1
+      rolls: 1
+    - item: mist_wood
+      total: 1
+      rolls: 1
+    - item: ore
+      total: 1
+      rolls: 1
+    - item: parchment
+      total: 1
+      rolls: 1
+    - item: red_mandrake
+      total: 1
+      rolls: 1
+    - item: scrap_iron
+      total: 2
+      rolls: 1
+  rings:
+    - group: darkmoor_t3_rings
+      total: 1
+      rolls: 1
+  snacks:
+    - item: rye_bread_fruit
+      total: 1
+      rolls: 1
+  treasurecards:
+    - item: handsome_fomori
+      total: 1
+      rolls: 1
+    - item: sleet_storm
+      total: 1
+      rolls: 1
 G14-DM-Werewolf_Boss:
   decks:
     - group: darkmoor_t2_decks

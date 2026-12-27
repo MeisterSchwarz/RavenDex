@@ -1,21 +1,2 @@
-ChillingAbominationAthame: {}
-DoomedAbominationAthame: {}
-JadeStuddedAthame: {}
-JeweledDagger: {}
-MythicAbominationAthame: {}
-NovicesAthame: {}
-RitualAthame: {}
-SanguineAbominationAthame: {}
-ScaryAbominationAthame: {}
-ScholomanticDeathKnife: {}
-ScholomanticDestructiveKnife: {}
-ScholomanticDevilishKnife: {}
-ScholomanticFortuneKnife: {}
-ScholomanticJusticeKnife: {}
-ScholomanticStrengthKnife: {}
-ScholomanticWorldlyKnife: {}
-ShockingAbominationAthame: {}
-SimpleDirk: {}
-StuddedKnife: {}
-SturdyBlade: {}
-TenseAbominationAthame: {}
+hearts_knife_of_tenacity:
+  school: life

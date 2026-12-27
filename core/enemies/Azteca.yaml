@@ -25,6 +25,10 @@ AZ-Dino-Undead-C:
   schools: [myth]
   locations:
     - Azteca/Interiors/AZ_Z02_GlimmeringChamber
+  affinities:
+    storm: 35
+    death: 35
+    myth: -80
 AZ-Dino-Undead-D:
   schools: [storm]
   locations:

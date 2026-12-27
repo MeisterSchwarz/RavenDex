@@ -7,6 +7,21 @@ AZ-Crab-Warrior-A:
     - item: bronze_gear
       total: 1
       rolls: 6
+AZ-Dino-Undead-C:
+  hats:
+    - item: indigo_wing_crown
+      total: 1
+      rolls: 1
+  reagents:
+    - item: lava_lily
+      total: 1
+      rolls: 1
+    - item: red_mandrake
+      total: 1
+      rolls: 1
+    - item: sunstone
+      total: 1
+      rolls: 1
 AZ-Elemental-Spirit-D:
   reagents:
     - item: black_lotus
@@ -15,6 +30,21 @@ AZ-Elemental-Spirit-D:
     - item: bone
       total: 1
       rolls: 6
+AZ-Monkey-SoldierBoss-B:
+  reagents:
+    - item: bone
+      total: 1
+      rolls: 1
+    - item: fire_blossom
+      total: 1
+      rolls: 1
+    - item: stone_block
+      total: 2
+      rolls: 1
+  rings:
+    - item: mother_moons_count_ring
+      total: 1
+      rolls: 1
 AZ-Piranha-Hunter-B:
   reagents:
     - item: fire_blossom
@@ -34,3 +64,18 @@ AZ-Shdweave-Warrior-F:
     - item: silver
       total: 1
       rolls: 6
+AZ-Tritops-SpkChief-B:
+  reagents:
+    - item: bronze_gear
+      total: 1
+      rolls: 1
+    - item: mist_wood
+      total: 1
+      rolls: 1
+    - item: red_mandrake
+      total: 1
+      rolls: 1
+  robes:
+    - item: vestment_of_the_hungry_lizard
+      total: 1
+      rolls: 1

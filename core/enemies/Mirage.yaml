@@ -1,7 +1,108 @@
+MR_Beetle_Scarab_B_01:
+  schools: [fire]
+  locations:
+    - Mirage/Interiors/MR_Z01_TombForgotten
+MR_Cactus_Bear_A_01:
+  schools: [life]
+  locations:
+    - Mirage/MR_Z00_Hub
+MR_Cat_SorcererF_B_01:
+  schools: [myth]
+  locations:
+    - Mirage/Interiors/MR_Z03_JezzeritMonastery
+MR_Cat_SorcererF_B_02:
+  schools: [ice]
+  locations:
+    - Mirage/Interiors/MR_Z03_JezzeritMonastery
+MR_Cat_SorcererF_C_Boss_01:
+  schools: [life]
+  locations:
+    - Mirage/Interiors/MR_Z03_JezzeritMonastery
+MR_Cat_Sorcerer_A_02:
+  schools: [death]
+  locations:
+    - Mirage/Interiors/MR_Z05_SnakishPass
+MR_Cat_Sorcerer_H_02:
+  schools: [ice]
+  locations:
+    - Mirage/MR_Z06_YakhalMountain
+MR_Cat_Warrior_B_Boss_01:
+  schools: [fire]
+  locations:
+    - Mirage/Interiors/MR_Z03_LordsRetreat
+MR_Cat_Warrior_C_Boss_01:
+  schools: [death]
+  locations:
+    - Mirage/Interiors/MR_Z06_RebelHQ_02
+MR_Djinn_Scholar_A_Boss_01:
+  schools: [storm, ice]
+  locations:
+    - Mirage/Interiors/MR_Z00_DumoozidsTent
+MR_Durvish_Captain_A_Boss_01:
+  schools: [storm]
+  locations:
+    - Mirage/Interiors/MR_Z03_BuriedGardens
+MR_Durvish_Sergeant_A_Boss_01:
+  schools: [balance]
+  locations:
+    - Mirage/Interiors/MR_Z03_BuriedGardens
+MR_Durvish_Sergeant_A_Boss_02:
+  schools: [balance]
+  locations:
+    - Mirage/Interiors/MR_Z01_TombForgotten
+MR_Durvish_Warrior_A_03:
+  schools: [ice]
+  locations:
+    - Mirage/Interiors/MR_Z01_TombForgotten
+MR_Durvish_Warrior_A_05:
+  schools: [myth]
+  locations:
+    - Mirage\MR_Z01_AlkaliBarrows
+MR_Durvish_Warrior_A_06:
+  schools: [fire]
+  locations:
+    - Mirage/Interiors/MR_Z03_BuriedGardens
 MR_Ghoulture_Hunter_A_01:
   schools: [death]
-  
+  locations:
+    - Mirage/MR_Z00_Hub
+MR_Ghoulture_Hunter_A_02:
+  schools: [myth]
+  locations:
+    - Mirage\MR_Z01_AlkaliBarrows
+MR_Mimic_ChestGold_A_Boss_02:
+  schools: [moon]
+  locations:
+    - Mirage/Interiors/MR_Z01_ForbiddenVault
+MR_Mongoose_Warrior_A_01:
+  schools: [storm]
+  locations:
+    - Mirage/Interiors/MR_Z04_MonguRefuge
+MR_Mongoose_Warrior_B_01:
+  schools: [life]
+  locations:
+    - Mirage/Interiors/MR_Z04_MonguRefuge
+MR_Mongoose_Warrior_C_Boss_01:
+  schools: [ice]
+  locations:
+    - Mirage/Interiors/MR_Z04_MonguRefuge
+MR_Ophidian_Brute_B_Boss_02:
+  schools: [ice]
+  locations:
+    - Mirage/Interiors/MR_Z05_ConstractorDepot
+MR_Ophidian_Brute_F_Boss_01:
+  schools: [fire, ice]
+  locations:
+    - Mirage/Interiors/MR_Z07_UnderDen
 MR_Ophidian_Soldier_A_01:
   schools: [myth]
   locations:
     - Mirage/MR_Z05_Istanboa
+MR_Sandworm_Adult_A_Boss_01:
+  schools: [balance, death]
+  locations:
+    - Mirage/Interiors/MR_Z03_CavernOfTheWurm
+MR_Shadow_Xerxes_A_Boss_01:
+  schools: [shadow]
+  locations:
+    - Mirage/Interiors/MR_Z02_NorthGate

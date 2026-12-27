@@ -1,6 +1,26 @@
-DM_Bauk_Base_A_01:
-  treasurecards:
-    - feint
-    - spirit_trap
-    - storm_trap
-  gold: [10, 15]
+MR_Elemental_BallSand_A:
+  jewels:
+    - item: lustrous_accurate_jade_11
+      total: 1
+      rolls: 4
+    - item: lustrous_damage_onyx_23
+      total: 1
+      rolls: 4
+    - item: lustrous_defense_onyx_45
+      total: 1
+      rolls: 4
+  reagents:
+    - item: brass
+      total: 1
+      rolls: 4
+    - item: spring
+      total: 1
+      rolls: 4
+    - item: tin
+      total: 1
+      rolls: 4
+  snacks:
+    - item: chili_cheese_fries
+      total: 1
+      rolls: 4
+

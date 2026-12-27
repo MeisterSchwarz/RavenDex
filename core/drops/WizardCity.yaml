@@ -1,0 +1,20 @@
+MR_Duncan_Grimwater_Boss:
+  snacks:
+    - item: hard_boiled_beetle_eggs
+      total: 1
+      rolls: 1 
+MR_Spectral_Guardian_A:
+  reagents:
+    - item: ore
+      total: 1
+      rolls: 2 
+  snacks:
+    - item: beast_wellington
+      total: 1
+      rolls: 2 
+    - item: chalupacabra
+      total: 1
+      rolls: 2 
+    - item: mustachios
+      total: 1
+      rolls: 2 

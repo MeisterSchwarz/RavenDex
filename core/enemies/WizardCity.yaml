@@ -131,6 +131,14 @@ KR_Treant_Wildfire_B:
   schools: [fire]
   locations:
     - WizardCity/KR_IsleOfArachnis
+MR_Duncan_Grimwater_Boss:
+  schools: [death]
+  locations:
+    - WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum
+MR_Spectral_Guardian_A:
+  schools: [ice]
+  locations:
+    - WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum
 Scarecrow-WCBoss-L03:
   schools: [fire]
   locations:
