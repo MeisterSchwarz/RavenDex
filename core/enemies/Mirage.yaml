@@ -57,7 +57,7 @@ MR_Durvish_Warrior_A_03:
 MR_Durvish_Warrior_A_05:
   schools: [myth]
   locations:
-    - Mirage\MR_Z01_AlkaliBarrows
+    - Mirage/MR_Z01_AlkaliBarrows
 MR_Durvish_Warrior_A_06:
   schools: [fire]
   locations:
@@ -69,7 +69,7 @@ MR_Ghoulture_Hunter_A_01:
 MR_Ghoulture_Hunter_A_02:
   schools: [myth]
   locations:
-    - Mirage\MR_Z01_AlkaliBarrows
+    - Mirage/MR_Z01_AlkaliBarrows
 MR_Mimic_ChestGold_A_Boss_02:
   schools: [moon]
   locations:
