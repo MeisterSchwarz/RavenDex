@@ -1,3 +1,21 @@
+MR_Cyclops02WHelmet_Model_01:
+  spellements:
+    amount: 4
+    requires_badge: defender_of_land_and_sky
+    excludes_badge: hero_of_light_and_shadow
+    items:
+      - item: iron_sultan
+        total: 1
+        rolls: 1
+      - item: qismahs_curse
+        total: 1
+        rolls: 1
+      - item: winged_sorrow
+        total: 1
+        rolls: 1
+      - item: witchs_house_call
+        total: 1
+        rolls: 1
 MR_Ophidian_Soldier_A_01:
   hats:
     - item: zruvan_helmet_of_demise
@@ -185,7 +203,6 @@ MR_Ophidian_Soldier_A_01:
     - item: yellow_troll
       total: 2
       rolls: 45
-
 MR_Skeletons_Shadow_A_01:
   spellements:
     amount: 5
@@ -205,5 +222,53 @@ MR_Skeletons_Shadow_A_01:
         total: 1
         rolls: 1
       - item: qismahs_curse
+        total: 1
+        rolls: 1
+MR_Spider_Grandfather_A_Boss_01:
+  spellements:
+    amount: 9
+    requires_badge: defender_of_land_and_sky
+    excludes_badge: hero_of_light_and_shadow
+    items:
+      - item: avenging_fossil
+        total: 1
+        rolls: 1
+      - item: chimera
+        total: 1
+        rolls: 1
+      - item: dr_vons_monster
+        total: 1
+        rolls: 1
+      - item: king_artorius_ice
+        total: 1
+        rolls: 1
+      - item: lamassu
+        total: 1
+        rolls: 1
+      - item: lord_of_winter
+        total: 2
+        rolls: 1
+      - item: sand_wurm
+        total: 1
+        rolls: 1
+      - item: storm_owl
+        total: 1
+        rolls: 1
+MR_Wyrm_Jabberwock_01:
+  spellements:
+    amount: 4
+    requires_badge: defender_of_land_and_sky
+    excludes_badge: hero_of_light_and_shadow
+    items:
+      - item: gnomes
+        total: 1
+        rolls: 1
+      - item: qismahs_curse
+        total: 1
+        rolls: 1
+      - item: sun_serpent
+        total: 1
+        rolls: 1
+      - item: witchs_house_call
         total: 1
         rolls: 1

@@ -38,6 +38,10 @@ MR_Cat_Warrior_C_Boss_01:
   schools: [death]
   locations:
     - Mirage/Interiors/MR_Z06_RebelHQ_02
+MR_Cyclops02WHelmet_Model_01:
+  schools: [shadow, myth]
+  locations:
+    - Mirage/Interiors/MR_Z10_WestTimeDune
 MR_Djinn_MageF_B_Boss_01:
   schools: [shadow]
   locations:
@@ -126,7 +130,15 @@ MR_Skeletons_Shadow_A_01:
     life: 10
     death: -40
     ice: -40
+MR_Spider_Grandfather_A_Boss_01:
+  schools: [shadow, storm]
+  locations:
+    - Mirage/Interiors/MR_Z10_NorthTimeDunes
 MR_WolfGryphon_Warrior_A_Boss_01:
   schools: [sun]
   locations:
     - Mirage/Interiors/MR_Z09_TimelessCenter
+MR_Wyrm_Jabberwock_01:
+  schools: [shadow, fire]
+  locations:
+    - Mirage/Interiors/MR_Z10_SouthTimeDune

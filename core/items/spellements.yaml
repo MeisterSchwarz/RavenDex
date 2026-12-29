@@ -1,7 +1,18 @@
+avenging_fossil: {}
+chimera: {}
+dr_vons_monster: {}
+gnomes:
+  school: life
+iron_sultan:
+  school: storm
 king_artorius_balance:
   school: balance
+king_artorius_ice:
+  school: ice
 king_artorius_myth:
   school: myth
+lamassu: {}
+lord_of_winter: {}
 rainbow_serpent:
   school: balance
 rain_of_fire:
@@ -9,7 +20,10 @@ rain_of_fire:
 sand_wurm: {}
 shu:
   school: ice
+storm_owl: {}
 the_hierophant: {}
 qismahs_curse:
   school: death
+winged_sorrow: {}
+witchs_house_call: {}
 wobbegong_frenzy: {}
