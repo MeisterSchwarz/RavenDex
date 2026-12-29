@@ -118,6 +118,12 @@ MR_Elemental_BallSand_A:
   schools: [balance]
   locations:
     - Arcanum/Interiors/AR_Dunes
+MR_Elemental_BlackHole_A_Boss_01:
+  schools: [shadow]
+  locations:
+    - Arcanum/Interiors/AR_Z01_ArbitersArena02
+  affinities:
+    any: -30
 KM_Mimic_ChestMusic_A_01: {}
 WL_Khrulhu_Lincoln_A_01:
   affinities:

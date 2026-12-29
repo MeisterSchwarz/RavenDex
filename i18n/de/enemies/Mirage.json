@@ -6,8 +6,10 @@
     "MR_Cat_SorcererF_C_Boss_01": "Mutter Oberin Miauhaim",
     "MR_Cat_Sorcerer_A_02": "Imperator Paleolo",
     "MR_Cat_Sorcerer_H_02": "Yakhal-Eisbewahrer",
+    "MR_Cat_Sorcerer_L_01": "Chronomant der Kabale",
     "MR_Cat_Warrior_B_Boss_01": "Graf Tirgis Grummel",
     "MR_Cat_Warrior_C_Boss_01": "Hauptmann Grot",
+    "MR_Djinn_MageF_B_Boss_01": "Eerkala",
     "MR_Djinn_Scholar_A_Boss_01": "Duumozid",
     "MR_Durvish_Captain_A_Boss_01": "Myriarch Ephialtes",
     "MR_Durvish_Sergeant_A_Boss_01": "Hauptmann Cosrow",
@@ -25,5 +27,7 @@
     "MR_Ophidian_Brute_F_Boss_01": "Boa Fett",
     "MR_Ophidian_Soldier_A_01": "Straßenviper",
     "MR_Sandworm_Adult_A_Boss_01": "Melanj",
-    "MR_Shadow_Xerxes_A_Boss_01": "Der Skorpion"
+    "MR_Shadow_Xerxes_A_Boss_01": "Der Skorpion",
+    "MR_Skeletons_Shadow_A_01": "Schattenknochen",
+    "MR_WolfGryphon_Warrior_A_Boss_01": "Wachsamer Adapa"
 }

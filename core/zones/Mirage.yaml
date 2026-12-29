@@ -78,7 +78,8 @@ Mirage/Interiors/MR_Z08_EeremGardens: {}
 Mirage/Interiors/MR_Z08_EerkalaCourt: {}
 Mirage/Interiors/MR_Z09_ChronocleChamber: {}
 Mirage/Interiors/MR_Z09_HouseOfScrolls: {}
-Mirage/Interiors/MR_Z09_TimelessCenter: {}
+Mirage/Interiors/MR_Z09_TimelessCenter:
+  ref: Mirage/Interiors/MR_Z09_TimelessTower
 Mirage/Interiors/MR_Z09_TimelessTower: {}
 Mirage/Interiors/MR_Z10_ChapterHall: {}
 Mirage/Interiors/MR_Z10_EastTimeDunes: {}

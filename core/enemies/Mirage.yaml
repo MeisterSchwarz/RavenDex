@@ -26,6 +26,10 @@ MR_Cat_Sorcerer_H_02:
   schools: [ice]
   locations:
     - Mirage/MR_Z06_YakhalMountain
+MR_Cat_Sorcerer_L_01:
+  schools: [fire]
+  locations:
+    - Mirage/Interiors/MR_Z10_ChapterHall
 MR_Cat_Warrior_B_Boss_01:
   schools: [fire]
   locations:
@@ -34,6 +38,13 @@ MR_Cat_Warrior_C_Boss_01:
   schools: [death]
   locations:
     - Mirage/Interiors/MR_Z06_RebelHQ_02
+MR_Djinn_MageF_B_Boss_01:
+  schools: [shadow]
+  locations:
+    - Mirage/Interiors/MR_Z08_EeremGardens
+  affinities:
+    myth: -35
+    storm: 10
 MR_Djinn_Scholar_A_Boss_01:
   schools: [storm, ice]
   locations:
@@ -106,3 +117,16 @@ MR_Shadow_Xerxes_A_Boss_01:
   schools: [shadow]
   locations:
     - Mirage/Interiors/MR_Z02_NorthGate
+MR_Skeletons_Shadow_A_01:
+  schools: [shadow]
+  locations:
+    - Mirage/Interiors/MR_Z10_EastTimeDunes
+  affinities:
+    fire: 10
+    life: 10
+    death: -40
+    ice: -40
+MR_WolfGryphon_Warrior_A_Boss_01:
+  schools: [sun]
+  locations:
+    - Mirage/Interiors/MR_Z09_TimelessCenter

@@ -135,6 +135,10 @@ MR_Duncan_Grimwater_Boss:
   schools: [death]
   locations:
     - WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum
+MR_Human_GrettaDK_A_Boss_01:
+  schools: [death]
+  locations:
+    - WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse02
 MR_Spectral_Guardian_A:
   schools: [ice]
   locations:

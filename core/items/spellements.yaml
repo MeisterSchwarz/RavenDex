@@ -1,4 +1,15 @@
-rainbow_serpent: {}
-shu: {}
+king_artorius_balance:
+  school: balance
+king_artorius_myth:
+  school: myth
+rainbow_serpent:
+  school: balance
+rain_of_fire:
+  school: fire
+sand_wurm: {}
+shu:
+  school: ice
 the_hierophant: {}
+qismahs_curse:
+  school: death
 wobbegong_frenzy: {}

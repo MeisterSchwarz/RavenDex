@@ -61,7 +61,8 @@ WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesHouse: {}
 WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesSanctum:
   ref: WizardCity/WC_Streets/Interiors/WC_DarkCave_MalistairesHouse
 WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse: {}
-WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse02: {}
+WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse02:
+  ref: WizardCity/WC_Streets/Interiors/WC_Firecat_CabalSafehouse
 WizardCity/WC_Streets/Interiors/WC_Firecat_H2: {}
 WizardCity/WC_Streets/Interiors/WC_Firecat_T1: {}
 WizardCity/WC_Streets/Interiors/WC_Firecat_T2: {}
@@ -75,6 +76,7 @@ WizardCity/WC_Streets/Interiors/WC_PET_Park: {}
 WizardCity/WC_Streets/Interiors/WC_Sunken_City_T1: {}
 WizardCity/WC_Streets/Interiors/WC_Sunken_City_T2: {}
 WizardCity/WC_Streets/Interiors/WC_Sunken_City_T3: {}
+WizardCity/WC_Streets/Interiors/WC_Triton_H2: {}
 WizardCity/WC_Streets/Interiors/WC_Triton_H3: {}
 WizardCity/WC_Streets/Interiors/WC_Triton_T1: {}
 WizardCity/WC_Streets/Interiors/WC_Unicorn_H2: {}

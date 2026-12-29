@@ -185,3 +185,25 @@ MR_Ophidian_Soldier_A_01:
     - item: yellow_troll
       total: 2
       rolls: 45
+
+MR_Skeletons_Shadow_A_01:
+  spellements:
+    amount: 5
+    requires_badge: defender_of_land_and_sky
+    excludes_badge: hero_of_light_and_shadow
+    items:
+      - item: king_artorius_balance
+        total: 1
+        rolls: 1
+      - item: king_artorius_myth
+        total: 1
+        rolls: 1
+      - item: rain_of_fire
+        total: 1
+        rolls: 1
+      - item: sand_wurm
+        total: 1
+        rolls: 1
+      - item: qismahs_curse
+        total: 1
+        rolls: 1
